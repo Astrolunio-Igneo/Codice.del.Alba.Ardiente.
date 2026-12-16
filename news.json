@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-16T03:40:57+00:00",
+  "actualizado": "2026-12-16T15:18:21+00:00",
   "items": [
+    {
+      "titulo": "Venezuela Frees Political Prisoners, but Their Jailers Are Still at Large",
+      "resumen": "Delcy Rodríguez’s “largest pardon in history” took 11 months, was presented as a measure of clemency without accountability, and left the repressive apparatus intact.",
+      "fuente": "Reason",
+      "url": "https://reason.com/2026/12/16/venezuela-frees-political-prisoners-but-their-jailers-are-still-at-large/",
+      "fecha": "2026-12-16"
+    },
     {
       "titulo": "Pentagon Intensifies Planning for Military Operations in Cuba",
       "resumen": "The Pentagon is accelerating its planning for military operations against Cuba. The White House wants the Cuban government to flee the country by the end of the year. The Los Angeles Times reported on Tuesday, citing…",
@@ -23,13 +30,6 @@
       "fecha": "2026-12-14"
     },
     {
-      "titulo": "D.C. Circuit Rejects Pete Hegseth's Attempt To Punish Sen. Mark Kelly for Political Speech",
-      "resumen": "The appeals court held that military retirees are not subject to the same censorship as active-duty service members.",
-      "fuente": "Reason",
-      "url": "https://reason.com/2026/12/14/d-c-circuit-rejects-pete-hegseths-attempt-to-punish-sen-mark-kelly-for-political-speech/",
-      "fecha": "2026-12-14"
-    },
-    {
       "titulo": "Amidst US-Israeli Push for Proxy War, Lebanese Protesters Reject Foreign Interference",
       "resumen": "Reprinted from Dragnet Substack with permission. Protests erupted in Lebanon this past week over the decision by the Lebanese government on December 1, 2026, to refer a case against Hezbollah members to the Judicial…",
       "fuente": "Antiwar.com",
@@ -39,32 +39,32 @@
   ],
   "politica": [
     {
-      "titulo": "Canadian pilot who dropped flyers over Cuba arrested in Florida on battery charges",
-      "resumen": "A Canadian pilot who flew over Cuba earlier this month, dropping leaflets calling for political freedoms on the communist island, is behind bars in Florida following an alleged altercation with a sheriff’s deputy…",
-      "fuente": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/news/crime/4835681/canada-pilot-flyers-cuba-arrested-florida/",
+      "titulo": "2 New Reports Find That Rent Control Is Destroying New York's Housing Market",
+      "resumen": "The city's uniquely restrictive scheme of rent regulation is destroying the financial and physical health of thousands of buildings.",
+      "fuente": "Reason",
+      "url": "https://reason.com/2026/12/16/2-new-reports-find-that-rent-control-is-destroying-new-yorks-housing-market/",
       "fecha": "2026-12-16"
     },
     {
-      "titulo": "Added Scenes Enrich Newly Released ‘Reagan: The Director’s Cut’",
-      "resumen": "Summary The harrowing moment President Ronald Reagan was wheeled into surgery after being shot is just one of the new treats found in the extended director’s cut of the film “Reagan,” which was released Monday on Prime…",
+      "titulo": "Want strings on police money? Make Congress tie them",
+      "resumen": "On Nov. 23, the Justice Department announced nearly $150 million in police hiring grants. The next day, a federal judge in Chicago permanently barred it from attaching certain strings to three cities’ 2025 awards from…",
+      "fuente": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/op-eds/4834872/congress-must-write-immigration-conditions-police-future-grants-unambiguously/",
+      "fecha": "2026-12-16"
+    },
+    {
+      "titulo": "America’s Energy Future Depends on What Washington Does Next",
+      "resumen": "Summary America is entering a period of extraordinary energy demand, and Washington cannot afford to repeat the policy mistakes that constrained energy production in the past. Our country needs more energy than ever…",
       "fuente": "The Daily Signal",
-      "url": "https://www.dailysignal.com/2026/12/15/added-scenes-enhance-directors-cut-of-reagan/",
-      "fecha": "2026-12-15"
+      "url": "https://www.dailysignal.com/2026/12/16/americas-energy-future/",
+      "fecha": "2026-12-16"
     },
     {
-      "titulo": "Ohio and New York Lead State Coalition Suing Trump Administration Over Prediction Market Regulation.",
-      "resumen": "A bipartisan 24-state coalition says federal regulators had no authority to write a new rule sanctioning sports betting on prediction markets.",
-      "fuente": "Reason",
-      "url": "https://reason.com/2026/12/15/ohio-and-new-york-lead-state-coalition-suing-trump-administration-over-prediction-market-regulation/",
-      "fecha": "2026-12-15"
-    },
-    {
-      "titulo": "Is the Christmas Story About Immigration?",
-      "resumen": "It was probably only a matter of time before the guy who said God is nonbinary portrayed Jesus as undocumented.",
+      "titulo": "Trump’s One-Sided Trade Deals",
+      "resumen": "His conditional agreements with India and Vietnam leave steep U.S. tariffs in place.",
       "fuente": "National Review",
-      "url": "https://www.nationalreview.com/article/is-the-christmas-story-about-immigration",
-      "fecha": "2026-12-15"
+      "url": "https://www.nationalreview.com/article/trump-s-trade-deals",
+      "fecha": "2026-12-16"
     },
     {
       "titulo": "What’s Wrong with Primaries",
@@ -76,82 +76,82 @@
   ],
   "diarias": [
     {
-      "titulo": "After mosque attack, US lawmakers blast colleagues’ Islamophobic remarks",
-      "resumen": "Muslim Congresswoman Ilhan Omar says the Milwaukee mosque shooter had sent her death threats.",
-      "fuente": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/after-mosque-attack-us-lawmakers-blast-colleagues-islamophobic-remarks?traffic_source=rss",
+      "titulo": "Iran: How war and poverty are militarizing classrooms",
+      "resumen": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
+      "fuente": "DW",
+      "url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-all-1573-rdf",
       "fecha": "2026-12-16",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "G20 exposes rifts between Trump and allies on Russia",
-      "resumen": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "titulo": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "resumen": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
       "fuente": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
       "fecha": "2026-12-16",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "¿Azúcar elevada? Cómo cuidar la glucosa en esta temporada",
-      "resumen": "Las posadas, la Navidad, el Año Nuevo y el Día de Reyes son tradiciones que esperamos con emoción para celebrar y compartir con familia y con amigos. Pero ¿qué pasa cuando vas a una cena familiar y alguien te ofrece un…",
-      "fuente": "Aleteia",
-      "url": "https://es.aleteia.org/2026/12/15/azucar-elevada-como-cuidar-la-glucosa-en-esta-temporada/",
-      "fecha": "2026-12-15",
-      "cat": "⛪ Iglesia católica"
-    },
-    {
-      "titulo": "América Latina y el Caribe: UNICEF alerta sobre el asesinato de niños",
-      "resumen": "Según el nuevo informe de la agencia de la ONU, más de 2000 niños y adolescentes fueron víctimas en Brasil en 2025, mientras que en Haití la cifra supera los 300. Las muertes también están aumentando en Ecuador. Detrás…",
+      "titulo": "La Santa Sede en la ONU: La IA debe estar al servicio de todos",
+      "resumen": "Con ocasión de la reunión plenaria informal de la Asamblea General, sobre el tema “Inteligencia artificial responsable: una transformación que nos corresponde a todos”, que tuvo lugar este 15 de diciembre en Nueva York…",
       "fuente": "Vatican News",
-      "url": "https://www.vaticannews.va/es/mundo/news/2026-12/america-latina-y-caribe-unicef-alerta-sobre-el-asesinato-ninos.html",
-      "fecha": "2026-12-15",
+      "url": "https://www.vaticannews.va/es/vaticano/news/2026-12/la-santa-sede-en-la-onu-la-ia-debe-estar-al-servicio-de-todos.html",
+      "fecha": "2026-12-16",
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
-      "resumen": "A conservative nonprofit is urging House leadership to make the China select committee a permanent fixture, citing its Nvidia probe and TikTok scrutiny.",
-      "fuente": "Fox News",
-      "url": "https://www.foxnews.com/politics/conservative-group-urges-house-leaders-reauthorize-select-committee-china-wake-nvidia-scandal",
-      "fecha": "2026-12-15",
-      "cat": "🇺🇸 Política de EE. UU."
+      "titulo": "Cuba announces Presidential pardon for more than 700 prisoners for Christmas",
+      "resumen": "The government passed the measure, also in view of the cordial relations between Cuba and the Holy See. Since 2011, almost 11,000 people are said to have benefited from similar pardons. Read all &nbsp;",
+      "fuente": "Vatican News (EN)",
+      "url": "https://www.vaticannews.va/en/world/news/2026-12/cuba-announces-presidential-pardon-700-prisoners-for-christmas.html",
+      "fecha": "2026-12-16",
+      "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "Grand jury rejected Comey indictment in classified leak case",
-      "resumen": "A grand jury reportedly rejected an indictment against former FBI Director James Comey last week in a case alleging he leaked sensitive national defense information to the media. CBS News reported that on Tuesday, a…",
+      "titulo": "Dow drop wipes out gains for year",
+      "resumen": "The Dow Jones Industrial Average has sunk below where it started the year at, as investors pull back from the market before the year is up. The Dow closed at 47,713.51 points on Tuesday, nearly 670 points less than…",
       "fuente": "The Hill",
-      "url": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/",
+      "url": "https://thehill.com/business/6284289-dow-falls-below-start-year/",
       "fecha": "2026-12-16",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "Ante empresarios de EEUU, Milei vaticinó su reelección, minimizó sus \"puteadas\" y dijo que \"destruirá\" el riesgo país",
-      "resumen": "El presidente habló en el cierre del CEO Forum of the Americas tras su participación en la cumbre del G20. Destacó el dato de la inflación de noviembre, dio un mensaje en tono electoral y afirmó: \"Algunos candidatos…",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/16/ante-empresarios-de-eeuu-milei-vaticino-su-reeleccion-minimizo-sus-puteadas-y-dijo-que-destruira-el-riesgo-pais/",
+      "titulo": "'Ill-served': Dems push $1T spending hike amid inflation, rising rates — warn against debate over how to pay",
+      "resumen": "Senate Democrats plan to repeal roughly $1 trillion in Republican health care cuts, per a memo from Sen. Ron Wyden targeting Trump's Medicaid changes.",
+      "fuente": "Fox News",
+      "url": "https://www.foxnews.com/politics/ill-served-dems-push-1t-spending-hike-amid-inflation-rising-rates-warn-against-debate-over-how-pay",
       "fecha": "2026-12-16",
-      "cat": "🇦🇷 Política argentina"
+      "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "Javier Milei en la cumbre del G20, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tomar deuda”",
-      "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "titulo": "Patricia Bullrich, en WCD 2026: un repaso de su carrera, el rol de la mujer en la política y por qué lucha de cara a elecciones",
+      "resumen": "La jefa del bloque libertario en el Senado lideró el panel “Liderar en la política” del evento “Reconocimiento a la Mujer Destacada en el Ámbito Empresarial”, organizado por LA NACION.",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-mandatario-sostuvo-que-la-argentina-no-necesita-tomar-nid16122026/",
+      "url": "https://www.lanacion.com.ar/politica/patricia-bullrich-en-wcd-2026-un-repaso-de-su-carrera-el-rol-de-la-mujer-en-la-politica-y-por-que-nid16122026/",
       "fecha": "2026-12-16",
       "cat": "🇦🇷 Política argentina"
     },
     {
-      "titulo": "Congreso amplía primera legislatura ordinaria hasta el 21 de diciembre para ver informes de la Comisión de Ética",
-      "resumen": "La ampliación regirá del 16 al 21 de diciembre y el pleno de la Cámara de Diputados verá como único tema en agenda los informes finales aprobados por Ética.",
-      "fuente": "RPP",
-      "url": "https://rpp.pe/politica/congreso/congreso-amplia-primera-legislatura-ordinaria-hasta-el-21-de-diciembre-noticia-1722988",
-      "fecha": "2026-12-15",
+      "titulo": "Milei tiene día libre en el lujoso hotel de Trump y mañana compartirá escenario con Shakira en un estadio de la NBA",
+      "resumen": "Terminada la cumbre global, el Presidente sigue en el ostentoso hotel de golf de Trump junto a Luis Caputo. Su única actividad de hoy es a las 21, cuando recibirá un premio en Boca Ratón. Este jueves habla en el estadio…",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/politica/milei-tiene-dia-libre-en-el-lujoso-hotel-de-trump-y-manana-compartira-escenario-con-shakira-en-un-estadio-de-la-nba-a2XY13v0t3k0",
+      "fecha": "2026-12-16",
+      "cat": "🇦🇷 Política argentina"
+    },
+    {
+      "titulo": "Estos seis feriados se moverán a lunes en 2027, según proyecto de ley del Gobierno",
+      "resumen": "Finalmente el gobierno de Keiko Fujimori ha presentado el proyecto de ley para cambiar los feriados",
+      "fuente": "Infobae Perú",
+      "url": "https://www.infobae.com/peru/2026/12/15/estos-seis-feriados-se-moveran-a-lunes-2027-ejecutivo-presenta-proyecto-con-formula-final-para-traslado/",
+      "fecha": "2026-12-16",
       "cat": "🇵🇪 Política peruana"
     },
     {
-      "titulo": "Ruth Luque pide que Congreso incluya caso Cerimedo en agenda de legislatura extraordinaria",
-      "resumen": "La senadora de Ahora Nación propone incluir en la agenda del Congreso investigaciones sobre el caso Cerimedo, revisión de decretos legislativos y medidas frente al Fenómeno El Niño para la prevención de emergencias…",
-      "fuente": "La República",
-      "url": "https://larepublica.pe/politica/2026/12/15/ruth-luque-pide-que-congreso-incluya-caso-cerimedo-en-agenda-de-legislatura-extraordinaria-hnews-453195",
+      "titulo": "Lee Jae Myung: “Para nuestro país, el Perú es un socio de especial relevancia de cara al futuro”",
+      "resumen": "El presidente de Corea del Sur, Lee Jae Myung, habla en exclusiva con El Comercio sobre su visita oficial al Perú, las relaciones bilaterales y las oportunidades de cooperación en comercio, infraestructura, defensa…",
+      "fuente": "El Comercio",
+      "url": "https://elcomercio.pe/politica/lee-jae-myung-para-nuestro-pais-el-peru-es-un-socio-de-especial-relevancia-de-cara-al-futuro-noticia/",
       "fecha": "2026-12-16",
       "cat": "🇵🇪 Política peruana"
     }
