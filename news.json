@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-18T05:08:27+00:00",
+  "actualizado": "2026-12-18T14:56:45+00:00",
   "items": [
+    {
+      "titulo": "From Cuba's Economic Ruins to Baseball's Biggest Stage",
+      "resumen": "As a child, Yandy Díaz dreamed of playing baseball in America. Jorge Díaz, his father, fled Cuba in 1998 and signed with the Texas Rangers’ farm system at age 24. He later played independent-league baseball, earning the…",
+      "fuente": "AIER",
+      "url": "https://thedailyeconomy.org/article/from-cubas-economic-ruins-to-baseballs-biggest-stage/",
+      "fecha": "2026-12-18"
+    },
     {
       "titulo": "Trump's Cruel Policy of Mass Delegalization",
       "resumen": "The administration has stripped legal status from hundreds of thousands of legal immigrants, including many who fled horrible oppression, violence, and war.",
@@ -28,28 +35,35 @@
       "fuente": "Ron Paul Institute",
       "url": "https://ronpaulinstitute.org/quitting-the-us-military/",
       "fecha": "2026-12-16"
-    },
-    {
-      "titulo": "How to Defend the Baltic States",
-      "resumen": "A larger NATO presence in the Baltics could provoke Russia. Stronger Baltic national militaries would go further to deter Moscow.",
-      "fuente": "Cato Recent Op-eds",
-      "url": "https://www.cato.org/commentary/how-defend-baltic-states",
-      "fecha": "2026-12-14"
     }
   ],
   "politica": [
     {
-      "titulo": "Booker balks at repeating overnight Senate speech",
-      "resumen": "Sen. Cory Booker (D-NJ) balked at a marathon Senate floor speech on Thursday evening, holding up floor action on Republican leadership’s home-stretch agenda for about two hours before yielding his time. Booker famously…",
-      "fuente": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/news/senate/4838999/booker-balks-overnight-senate-speech/",
+      "titulo": "Congress Referees from the Sidelines",
+      "resumen": "Do college sports need the federal government’s micromanagement?",
+      "fuente": "National Review",
+      "url": "https://www.nationalreview.com/article/congress-referees-from-the-sidelines",
       "fecha": "2026-12-18"
     },
     {
-      "titulo": "We Need A Total and Complete Shutdown Of The Arkansas Supreme Court Until We Can Figure Out What Is Going On",
-      "resumen": "Maybe Walmart should take over the state judiciary?",
+      "titulo": "When People Disappear",
+      "resumen": "Plus: Epstein and Congress, New York's gone to the dogs (again), the regret economy, and more...",
       "fuente": "Reason",
-      "url": "https://reason.com/volokh/2026/12/17/we-need-a-total-and-complete-shutdown-of-the-arkansas-supreme-court-until-we-can-figure-out-what-is-going-on/",
+      "url": "https://reason.com/2026/12/18/when-people-disappear/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "titulo": "Democrats ice-cold on Kamala Harris 3.0",
+      "resumen": "According to a new Washington Post poll, a majority of Democratic voters do not wish to see former vice president and twice-failed presidential candidate Kamala Harris take a third crack at winning the White House…",
+      "fuente": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/opinion/4839178/democrats-ice-cold-kamala-harris-2028-elections/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "titulo": "The Short Queue: Tocqueville and the Left",
+      "resumen": "Words like “liberal” or “right” or “left” have fluid meanings.",
+      "fuente": "Law & Liberty",
+      "url": "https://lawliberty.org/the-short-queue/the-short-queue-tocqueville-and-the-left/",
       "fecha": "2026-12-18"
     },
     {
@@ -58,100 +72,86 @@
       "fuente": "The Daily Signal",
       "url": "https://www.dailysignal.com/2026/12/17/british-trauma-courts-are-a-miscarriage-of-justice/",
       "fecha": "2026-12-17"
-    },
-    {
-      "titulo": "Habermas y el liberalismo (III): Estado social y Administrador prestacional",
-      "resumen": "I. Los paradigmas del derecho y la pregunta liberal En la parte final de Facticidad y Validez, Habermas aborda los paradigmas del derecho. Allí explica distintas concepciones que han operado en la modernidad y sitúa el…",
-      "fuente": "Instituto Juan de Mariana",
-      "url": "https://juandemariana.org/habermas-y-el-liberalismo-iii-estado-social-y-administrador-prestacional/",
-      "fecha": "2026-12-17"
-    },
-    {
-      "titulo": "Why Are Blue States Leaving Education Dollars on the Table? Secretary McMahon Blames the Teachers’ Unions",
-      "resumen": "Six blue states have opted out of the Education Freedom Tax Credit program, which is funded through private donations.",
-      "fuente": "National Review",
-      "url": "https://www.nationalreview.com/article/why-are-blue-states-leaving-education-dollars-on-the-table-secretary-mcmahon-blames-the-teachers",
-      "fecha": "2026-12-17"
     }
   ],
   "diarias": [
     {
-      "titulo": "Europe’s far-right movements are gaining power. Can they work together?",
-      "resumen": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
-      "fuente": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
-      "fecha": "2026-12-18",
-      "cat": "⚔️ Guerra"
-    },
-    {
-      "titulo": "US strike kills three 'narco-terrorists' in Caribbean",
-      "resumen": "US Southern Command said it carried out a \"lethal strike\" on a vessel \"operating along established narco-trafficking routes.\" Critics have questioned the legality and effectiveness of such operations.",
+      "titulo": "China-Japan row escalating over Tokyo-Taipei trade deal",
+      "resumen": "Beijing and Tokyo have been trading barbs since November 2025, when Japan's PM Sanae Takaichi warned a Chinese attack on Taiwan would pose a danger to Japan's existence. The new trade deal is set to ramp up the pressure.",
       "fuente": "DW",
-      "url": "https://www.dw.com/en/us-strike-kills-three-narco-terrorists-in-caribbean/a-80260429?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/china-japan-row-escalating-over-tokyo-taipei-trade-deal/a-80263067?maca=en-rss-en-all-1573-rdf",
       "fecha": "2026-12-18",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "Un Adviento juntos: preparación en pareja hacia Navidad",
-      "resumen": "Todos sabemos cómo preparar la casa para Navidad, pero ¿qué pasa cuando se trata de preparar el corazón en pareja? El Adviento nos recuerda que lo más importante de estas fechas no se envuelve en papel ni se mide por la…",
-      "fuente": "Aleteia",
-      "url": "https://es.aleteia.org/2026/12/17/un-adviento-juntos-preparacion-en-pareja-hacia-navidad/",
-      "fecha": "2026-12-17",
+      "titulo": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "resumen": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "fuente": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-18",
+      "cat": "⚔️ Guerra"
+    },
+    {
+      "titulo": "Alaska: Missionaries at the ends of the Earth",
+      "resumen": "Bishop Steven John Maekawa, whose US Diocese of Fairbanks covers approximately two-thirds of Alaska, tells Vatican News about the spiritual life of Catholics, where some people wait a year or more for a priest to arrive…",
+      "fuente": "Vatican News (EN)",
+      "url": "https://www.vaticannews.va/en/church/news/2026-12/alaska-missionaries-at-the-ends-of-the-earth.html",
+      "fecha": "2026-12-18",
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "León XIV se reúne con obispos polacos: construir la unidad, construir puentes",
-      "resumen": "Esta mañana, el Papa recibió en el Vaticano a los líderes de la Conferencia Episcopal Polaca. Le presentaron al Pontífice la situación de la Iglesia y la sociedad, abordando también las divisiones, la ayuda a Ucrania y…",
+      "titulo": "Publicado en español volumen que recoge homilías privadas de Benedicto XIV",
+      "resumen": "El volumen, titulado “Dios es la verdadera realidad. Homilías privadas II. Tiempo ordinario”, recoge las homilías dominicales de Benedicto XIV en el curso de las celebraciones “privadas”, tanto durante su pontificado…",
       "fuente": "Vatican News",
-      "url": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-se-reune-con-obispos-polacos-construir-la-unidad.html",
-      "fecha": "2026-12-17",
+      "url": "https://www.vaticannews.va/es/vaticano/news/2026-12/en-espanol-volumen-que-recoge-homilias-privadas-de-benedicto-xiv.html",
+      "fecha": "2026-12-18",
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "House Ethics panel refers Ogles to DOJ for 'misreporting' campaign finances",
-      "resumen": "The House Ethics Committee on Thursday said it has evidence of alleged campaign finance violations in connection with Rep. Andy Ogles (R-Tenn.) and will refer this evidence to the Department of Justice (DOJ). The…",
-      "fuente": "The Hill",
-      "url": "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/",
-      "fecha": "2026-12-18",
-      "cat": "🇺🇸 Política de EE. UU."
-    },
-    {
-      "titulo": "DOJ must release more Epstein files — here’s what could be revealed after Senate overrides Trump veto",
-      "resumen": "The Epstein Files Transparency Act II allows the disgraced financier’s victims, Congress and state attorneys general to sue to force the disclosure of documents previously withheld by the DOJ.",
+      "titulo": "House Ethics Committee refers GOP Rep. Cory Mills to the DOJ for possible criminal prosecution",
+      "resumen": "The House Ethics Committee voted on Dec. 2 to make the referral of the Florida Republican, who lost his 7th District primary race in August.",
       "fuente": "NY Post",
-      "url": "https://nypost.com/2026/12/17/us-news/what-material-could-the-new-epstein-transparency-law-reveal/",
-      "fecha": "2026-12-17",
+      "url": "https://nypost.com/2026/12/18/us-news/house-ethics-committee-refers-gop-rep-cory-mills-to-the-doj-for-possible-criminal-prosecution/",
+      "fecha": "2026-12-18",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "El Senado aprobó el Presupuesto 2027, el Super RIGI, la ley de Hojarasca y varios tratados internacionales",
-      "resumen": "La Cámara Alta desarrolla una maratónica sesión. A raíz de los cambios que se introdujeron, el Presupuesto y el Super RIGI se volverán a tratar el martes en Diputados para su sanción definitiva. Por su parte, la ley de…",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/17/senado-en-vivo-ultimas-noticias-del-debate-por-el-presupuesto-2027-ley-hojarasca-y-super-rigi/",
+      "titulo": "Luigi Mangione to receive federal sentence in UnitedHealthcare CEO death",
+      "resumen": "Mangione, 28, is scheduled to be sentenced on two federal stalking charges after presentations from both the prosecution and defense, each of which is expected to last around 90 minutes.",
+      "fuente": "The Hill",
+      "url": "https://thehill.com/homenews/state-watch/6290308-luigi-mangione-to-receive-federal-sentence-in-unitedhealthcare-ceo-death/",
       "fecha": "2026-12-18",
-      "cat": "🇦🇷 Política argentina"
+      "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "El oficialismo consiguió la aprobación en el Senado del Súper RIGI y de la ley de Hojarasca",
-      "resumen": "Las dos iniciativas ya contaban con media sanción en Diputados; el régimen de incentivo a las inversiones superiores deberá regresar a la cámara de origen para convalidar lo cambios realizados hoy en el recinto",
+      "titulo": "Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, dijo el Presidente",
+      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/el-oficialismo-consiguio-la-aprobacion-del-super-rigi-y-avanza-en-el-tratamiento-de-la-ley-de-nid18122026/",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-defender-la-propiedad-es-terminar-con-la-inflacion-dijo-el-nid18122026/",
       "fecha": "2026-12-18",
       "cat": "🇦🇷 Política argentina"
     },
     {
-      "titulo": "Cinco testigos acusan a Heber López de darse a la fuga durante intervención policial: Los detalles que dieron a la Comisión de Ética",
-      "resumen": "“Se empezó a reír y me dijo que lo deje ir”: el testimonio del policía que intervino al diputado Heber López Letona Heber López acepta pena suspendida de cinco meses por manejar ebrio, según acuerdo de terminación…",
+      "titulo": "Paro aeronáutico: ATE amenazó con afectar más de 100 vuelos durante las Fiestas y publicó una lista de servicios impactados",
+      "resumen": "El sindicato que conduce Rodolfo Aguiar anunció qué servicios incluirá en la protesta por aumentos salariales. El Gobierno le había exigido que coordinara con la ANAC que se cumpla el 75% de las prestaciones esenciales…",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/18/paro-aeronautico-ate-amenazo-con-afectar-mas-de-100-vuelos-durante-las-fiestas-y-publico-una-lista-de-servicios-afectados/",
+      "fecha": "2026-12-18",
+      "cat": "🇦🇷 Política argentina"
+    },
+    {
+      "titulo": "Roberto Sánchez en el banquillo: PJ inicia juicio en su contra por presunta falsa declaración de aportes",
+      "resumen": "El Poder Judicial iniciará juicio oral contra Roberto Sánchez, por presunta falsa declaración en la información sobre aportes de campaña e información financiera partidaria ante la Onpe.",
       "fuente": "El Comercio",
-      "url": "https://elcomercio.pe/politica/cinco-testigos-acusan-a-heber-lopez-de-darse-a-la-fuga-durante-intervencion-policial-los-detalles-que-dieron-a-la-comision-de-etica-noticia/",
+      "url": "https://elcomercio.pe/politica/roberto-sanchez-en-el-banquillo-pj-inicia-juicio-en-su-contra-por-presunta-falsa-declaracion-de-aportes-los-detalles-del-caso-audiencia-noticia/",
       "fecha": "2026-12-18",
       "cat": "🇵🇪 Política peruana"
     },
     {
-      "titulo": "Especialistas cuestionan anuncio de Keiko Fujimori sobre enseñanza del terrorismo: \"Se busca instalar una visión única\"",
-      "resumen": "La propuesta de la mandataria de incorporar la enseñanza de la subversión y el terrorismo en los colegios genera cuestionamientos entre especialistas, quienes advierten que podría responder a intereses políticos del…",
+      "titulo": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
+      "resumen": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en siete años y su publicación coincide con Keiko Fujimori…",
       "fuente": "La República",
-      "url": "https://larepublica.pe/politica/2026/12/17/especialistas-cuestionan-anuncio-de-keiko-fujimori-sobre-ensenanza-del-terrorismo-se-busca-instalar-una-vision-unica-hnews-1499485",
+      "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
       "fecha": "2026-12-18",
       "cat": "🇵🇪 Política peruana"
     }
