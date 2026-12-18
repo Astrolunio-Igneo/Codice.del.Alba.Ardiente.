@@ -1,18 +1,18 @@
 {
-  "actualizado": "2026-12-18T14:56:45+00:00",
+  "actualizado": "2026-12-18T20:28:30+00:00",
   "items": [
+    {
+      "titulo": "Cards Against Humanity Finally Got Its Money Back. Many Others Are Still Waiting.",
+      "resumen": "The Trump administration has refunded about $130 billion of the $166 billion in illegal tax revenue it collected through IEEPA tariffs.",
+      "fuente": "Reason",
+      "url": "https://reason.com/2026/12/18/cards-against-humanity-finally-got-its-money-back-many-others-are-still-waiting/",
+      "fecha": "2026-12-18"
+    },
     {
       "titulo": "From Cuba's Economic Ruins to Baseball's Biggest Stage",
       "resumen": "As a child, Yandy Díaz dreamed of playing baseball in America. Jorge Díaz, his father, fled Cuba in 1998 and signed with the Texas Rangers’ farm system at age 24. He later played independent-league baseball, earning the…",
       "fuente": "AIER",
       "url": "https://thedailyeconomy.org/article/from-cubas-economic-ruins-to-baseballs-biggest-stage/",
-      "fecha": "2026-12-18"
-    },
-    {
-      "titulo": "Trump's Cruel Policy of Mass Delegalization",
-      "resumen": "The administration has stripped legal status from hundreds of thousands of legal immigrants, including many who fled horrible oppression, violence, and war.",
-      "fuente": "Reason",
-      "url": "https://reason.com/volokh/2026/12/17/trumps-cruel-policy-of-mass-delegalization/",
       "fecha": "2026-12-18"
     },
     {
@@ -30,33 +30,40 @@
       "fecha": "2026-12-17"
     },
     {
-      "titulo": "Quitting the US Military",
-      "resumen": "“I quit.” By saying these two words to their bosses, most employees in America can terminate their jobs. For members of the military, this option tends to not work out so well. Telling the boss “I quit” is likely to be…",
-      "fuente": "Ron Paul Institute",
-      "url": "https://ronpaulinstitute.org/quitting-the-us-military/",
-      "fecha": "2026-12-16"
+      "titulo": "Truth in Advertising: Rename the Department of Defense the Department of War",
+      "resumen": "Most American adventures abroad have been offensive operations.",
+      "fuente": "Cato Recent Op-eds",
+      "url": "https://www.cato.org/commentary/truth-advertising-rename-department-defense-department-war",
+      "fecha": "2026-12-17"
     }
   ],
   "politica": [
     {
-      "titulo": "Congress Referees from the Sidelines",
-      "resumen": "Do college sports need the federal government’s micromanagement?",
-      "fuente": "National Review",
-      "url": "https://www.nationalreview.com/article/congress-referees-from-the-sidelines",
-      "fecha": "2026-12-18"
-    },
-    {
-      "titulo": "When People Disappear",
-      "resumen": "Plus: Epstein and Congress, New York's gone to the dogs (again), the regret economy, and more...",
-      "fuente": "Reason",
-      "url": "https://reason.com/2026/12/18/when-people-disappear/",
-      "fecha": "2026-12-18"
-    },
-    {
-      "titulo": "Democrats ice-cold on Kamala Harris 3.0",
-      "resumen": "According to a new Washington Post poll, a majority of Democratic voters do not wish to see former vice president and twice-failed presidential candidate Kamala Harris take a third crack at winning the White House…",
+      "titulo": "Hegseth lays out his four B’s guiding principles: Bibles, babies, borders, bullets",
+      "resumen": "Secretary of War Pete Hegseth laid out his four B’s guiding principles for the United States at TPUSA’s Amfest conference — Bibles, babies, borders, bullets. In his appearance at the conservative conference in Phoenix…",
       "fuente": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/opinion/4839178/democrats-ice-cold-kamala-harris-2028-elections/",
+      "url": "https://www.washingtonexaminer.com/policy/defense/4839723/hegseth-lays-out-his-four-bs-guiding-principles-bibles-babies-borders-bullets-vision-of-christian-nation/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "titulo": "Thomas and Alito: The Most Independent Justices of the Modern Era",
+      "resumen": "\"There is one act of independence that can be quantified objectively: does the Justice strategically time his retirement to ensure he will be replaced by a President of a particular political party.\"",
+      "fuente": "Reason",
+      "url": "https://reason.com/volokh/2026/12/18/thomas-and-alito-the-most-independent-justices-of-the-modern-era/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "titulo": "Study: Virginia Car Tax Repeal Could Shift Tax Burden",
+      "resumen": "THE CENTER SQUARE—Getting rid of Virginia’s car tax could mean paying higher taxes elsewhere, according to a report released this week. Old Dominion University’s Dragas Center for Economic Analysis and Policy examined…",
+      "fuente": "The Daily Signal",
+      "url": "https://www.dailysignal.com/2026/12/18/study-virginia-car-tax-repeal/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "titulo": "The Crushing Banality of the Epstein Veto Override",
+      "resumen": "Even if Congress could provide the public with accountability, they’re not getting it from this bill.",
+      "fuente": "National Review",
+      "url": "https://www.nationalreview.com/article/the-crushing-banality-of-the-epstein-veto-override",
       "fecha": "2026-12-18"
     },
     {
@@ -65,63 +72,64 @@
       "fuente": "Law & Liberty",
       "url": "https://lawliberty.org/the-short-queue/the-short-queue-tocqueville-and-the-left/",
       "fecha": "2026-12-18"
-    },
-    {
-      "titulo": "British ‘Trauma Courts’ Are a Miscarriage of Justice",
-      "resumen": "Summary One of the hallmarks of classical liberalism is a belief in the equality of man before the law. As Enlightenment thinker Cesare Beccaria argued, “punishments are to be estimated, not by the sensibility of the…",
-      "fuente": "The Daily Signal",
-      "url": "https://www.dailysignal.com/2026/12/17/british-trauma-courts-are-a-miscarriage-of-justice/",
-      "fecha": "2026-12-17"
     }
   ],
   "diarias": [
     {
-      "titulo": "China-Japan row escalating over Tokyo-Taipei trade deal",
-      "resumen": "Beijing and Tokyo have been trading barbs since November 2025, when Japan's PM Sanae Takaichi warned a Chinese attack on Taiwan would pose a danger to Japan's existence. The new trade deal is set to ramp up the pressure.",
-      "fuente": "DW",
-      "url": "https://www.dw.com/en/china-japan-row-escalating-over-tokyo-taipei-trade-deal/a-80263067?maca=en-rss-en-all-1573-rdf",
+      "titulo": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+      "resumen": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
+      "fuente": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
       "fecha": "2026-12-18",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "resumen": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "titulo": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "resumen": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
       "fuente": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
       "fecha": "2026-12-18",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "Alaska: Missionaries at the ends of the Earth",
-      "resumen": "Bishop Steven John Maekawa, whose US Diocese of Fairbanks covers approximately two-thirds of Alaska, tells Vatican News about the spiritual life of Catholics, where some people wait a year or more for a priest to arrive…",
-      "fuente": "Vatican News (EN)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-12/alaska-missionaries-at-the-ends-of-the-earth.html",
+      "titulo": "¿Supersticiones de Año Nuevo? La propuesta cristiana de un sacerdote",
+      "resumen": "Comer doce uvas con las doce campanadas, salir para dar la vuelta con una maleta, usar ropa interior roja y amarilla, decretar que este sí será nuestro año para cumplir nuestros sueños… estas y más prácticas…",
+      "fuente": "Aleteia",
+      "url": "https://es.aleteia.org/2026/12/18/supersticiones-de-ano-nuevo-la-propuesta-cristiana-de-un-sacerdote/",
       "fecha": "2026-12-18",
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "Publicado en español volumen que recoge homilías privadas de Benedicto XIV",
-      "resumen": "El volumen, titulado “Dios es la verdadera realidad. Homilías privadas II. Tiempo ordinario”, recoge las homilías dominicales de Benedicto XIV en el curso de las celebraciones “privadas”, tanto durante su pontificado…",
+      "titulo": "Indonesia. Llamado del obispo de Timika al diálogo y la paz en Papúa",
+      "resumen": "Monseñor Bernardus Bopitwos Baru llama la atención sobre las dificultades de las comunidades desplazadas, las consecuencias del conflicto para la educación de los niños y la necesidad de promover el diálogo, la…",
       "fuente": "Vatican News",
-      "url": "https://www.vaticannews.va/es/vaticano/news/2026-12/en-espanol-volumen-que-recoge-homilias-privadas-de-benedicto-xiv.html",
+      "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/papua-indonesia-iglesia-doctrina-social-paz-reconciliacion.html",
       "fecha": "2026-12-18",
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "House Ethics Committee refers GOP Rep. Cory Mills to the DOJ for possible criminal prosecution",
-      "resumen": "The House Ethics Committee voted on Dec. 2 to make the referral of the Florida Republican, who lost his 7th District primary race in August.",
-      "fuente": "NY Post",
-      "url": "https://nypost.com/2026/12/18/us-news/house-ethics-committee-refers-gop-rep-cory-mills-to-the-doj-for-possible-criminal-prosecution/",
+      "titulo": "Chicago officials fast-track push to erase Andrew Jackson’s name from park, cut public comment time in half",
+      "resumen": "The Chicago Park District is fast-tracking a vote to strip Andrew Jackson's name from the historic park after 145 years, halving public comment time.",
+      "fuente": "Fox News",
+      "url": "https://www.foxnews.com/politics/chicago-officials-fast-track-push-erase-andrew-jackson-name-park-cut-public-comment-time-half",
       "fecha": "2026-12-18",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "Luigi Mangione to receive federal sentence in UnitedHealthcare CEO death",
-      "resumen": "Mangione, 28, is scheduled to be sentenced on two federal stalking charges after presentations from both the prosecution and defense, each of which is expected to last around 90 minutes.",
+      "titulo": "Court orders Trump administration to reinstate billions in green grants yanked from blue states",
+      "resumen": "A federal judge on Friday ordered the Trump administration to reinstate more than $7 billion in grant funding it pulled from states that voted for Democrats in the 2024 presidential election. Judge Rita Lin, a Biden…",
       "fuente": "The Hill",
-      "url": "https://thehill.com/homenews/state-watch/6290308-luigi-mangione-to-receive-federal-sentence-in-unitedhealthcare-ceo-death/",
+      "url": "https://thehill.com/policy/energy-environment/6291561-trump-green-grants-blue-states-energy-department/",
       "fecha": "2026-12-18",
       "cat": "🇺🇸 Política de EE. UU."
+    },
+    {
+      "titulo": "Javier Milei anunció una cadena nacional para el martes y confirmó cuándo será la entrevista con Pedro Rosemblat",
+      "resumen": "El Presidente informó en X que hablará por cadena nacional el martes 22 a las 20.30. Además, dará entrevistas en vivo el lunes con Antonio Laje en A24 y el miércoles con Pedro Rosemblat en Gelatina. Leer más",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/politica/milei-anuncio-una-cadena-nacional-para-el-martes-y-su-agenda-de-entrevistas-aYBpx8y2JVZX",
+      "fecha": "2026-12-18",
+      "cat": "🇦🇷 Política argentina"
     },
     {
       "titulo": "Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, dijo el Presidente",
@@ -132,26 +140,18 @@
       "cat": "🇦🇷 Política argentina"
     },
     {
-      "titulo": "Paro aeronáutico: ATE amenazó con afectar más de 100 vuelos durante las Fiestas y publicó una lista de servicios impactados",
-      "resumen": "El sindicato que conduce Rodolfo Aguiar anunció qué servicios incluirá en la protesta por aumentos salariales. El Gobierno le había exigido que coordinara con la ANAC que se cumpla el 75% de las prestaciones esenciales…",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/18/paro-aeronautico-ate-amenazo-con-afectar-mas-de-100-vuelos-durante-las-fiestas-y-publico-una-lista-de-servicios-afectados/",
-      "fecha": "2026-12-18",
-      "cat": "🇦🇷 Política argentina"
-    },
-    {
-      "titulo": "Roberto Sánchez en el banquillo: PJ inicia juicio en su contra por presunta falsa declaración de aportes",
-      "resumen": "El Poder Judicial iniciará juicio oral contra Roberto Sánchez, por presunta falsa declaración en la información sobre aportes de campaña e información financiera partidaria ante la Onpe.",
+      "titulo": "Corea colaborará con el Perú frente al fenómeno de El Niño: todos los acuerdos alcanzados y su impacto",
+      "resumen": "La presidenta Keiko Fujimori y su homólogo Lee Jae Myung suscribieron 12 instrumentos para impulsar la cooperación bilateral y evaluar la modernización del TLC.",
       "fuente": "El Comercio",
-      "url": "https://elcomercio.pe/politica/roberto-sanchez-en-el-banquillo-pj-inicia-juicio-en-su-contra-por-presunta-falsa-declaracion-de-aportes-los-detalles-del-caso-audiencia-noticia/",
+      "url": "https://elcomercio.pe/politica/acuerdos-entre-peru-y-corea-del-sur-corea-colaborara-con-el-peru-para-fortalecer-la-respuesta-frente-al-fenomeno-de-el-nino-todos-los-acuerdos-alcanzados-y-su-impacto-keiko-fujimori-lee-jae-myung-visita-el-peru-noticia/",
       "fecha": "2026-12-18",
       "cat": "🇵🇪 Política peruana"
     },
     {
-      "titulo": "Raúl Tola: “Con los antecedentes del fujimorismo, hay temores muy fundados sobre lo que pueda pasar en nuestro país”",
-      "resumen": "La última novela de Raúl Tola, El peso del aire, va sobre el periodismo peruano durante el primer gobierno de Fujimori. Esta es una novela que Tola ha escrito en siete años y su publicación coincide con Keiko Fujimori…",
+      "titulo": "Roberto Sánchez tras frenarse su juicio: “Dicha acusación fiscal sigue tan tembleque como el senador Miguel Torres”",
+      "resumen": "El juez rechazó iniciar el juicio contra el dirigente de Juntos por el Perú por presuntos falsos aportes ante la ONPE. Además, ordenó revisar un pedido de archivo y cuestionó fallas del proceso.",
       "fuente": "La República",
-      "url": "https://larepublica.pe/politica/2026/08/21/raul-tola-con-los-antecedentes-del-fujimorismo-hay-temores-muy-fundados-sobre-lo-que-pueda-pasar-en-nuestro-pais-hnews-1721433",
+      "url": "https://larepublica.pe/politica/2026/12/18/roberto-sanchez-tras-frenarse-su-juicio-dicha-acusacion-fiscal-sigue-tan-tembleque-como-el-senador-miguel-torres-hnews-1488150",
       "fecha": "2026-12-18",
       "cat": "🇵🇪 Política peruana"
     }
