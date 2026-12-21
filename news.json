@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-20T23:26:59+00:00",
+  "actualizado": "2026-12-21T05:23:45+00:00",
   "items": [
+    {
+      "titulo": "Meet the New Boss. Same as the Old Boss",
+      "resumen": "The formation of a new Israeli government on December 10 was celebrated by Western corporate media and liberal politicians as a turning point for the Israeli nation and the Palestinians whose lives it controls…",
+      "fuente": "Antiwar.com",
+      "url": "https://original.antiwar.com/harrison_berger/2026/12/20/meet-the-new-boss-same-as-the-old-boss-2/?utm_source=rss&utm_medium=rss&utm_campaign=meet-the-new-boss-same-as-the-old-boss-2",
+      "fecha": "2026-12-21"
+    },
     {
       "titulo": "Trump Expects to Meet with Kim in 2027",
       "resumen": "President Donald Trump says he expects to meet with North Korean Supreme Leader Kim Jong Un sometime next year. Trump has suggested several times in recent months that he could meet with Kim, but North Korea has ruled…",
@@ -23,27 +30,20 @@
       "fecha": "2026-12-19"
     },
     {
-      "titulo": "From Cuba's Economic Ruins to Baseball's Biggest Stage",
-      "resumen": "As a child, Yandy Díaz dreamed of playing baseball in America. Jorge Díaz, his father, fled Cuba in 1998 and signed with the Texas Rangers’ farm system at age 24. He later played independent-league baseball, earning the…",
-      "fuente": "AIER",
-      "url": "https://thedailyeconomy.org/article/from-cubas-economic-ruins-to-baseballs-biggest-stage/",
-      "fecha": "2026-12-18"
-    },
-    {
-      "titulo": "The Venezuela Model Comes to Cuba",
-      "resumen": "It seems another war of choice is upon us. This time, the Trump administration – now fully embracing the rhetoric and behavior of Bush-era neoconservative ideologues – has its eyes on Cuba. After months of economic…",
+      "titulo": "‘International Legitimacy’: Eisenkot and the Rebranding of a Genocidal War",
+      "resumen": "The genocide in Gaza has not ended, yet Europe is already talking about a fresh start with Israel. Ursula von der Leyen is eager to “seize this opportunity to reset relations between Europe and Israel.” The president of…",
       "fuente": "Antiwar.com",
-      "url": "https://original.antiwar.com/nolan_denaro/2026/12/17/the-venezuela-model-comes-to-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=the-venezuela-model-comes-to-cuba",
-      "fecha": "2026-12-18"
+      "url": "https://original.antiwar.com/ramzy-baroud/2026/12/20/international-legitimacy-eisenkot-and-the-rebranding-of-a-genocidal-war/?utm_source=rss&utm_medium=rss&utm_campaign=international-legitimacy-eisenkot-and-the-rebranding-of-a-genocidal-war",
+      "fecha": "2026-12-21"
     }
   ],
   "politica": [
     {
-      "titulo": "Minnesota senator says Border Patrol agent charges ‘not about politics’",
-      "resumen": "Sen. Tina Smith (D-MN) defended the recent charges brought against the Border Patrol agent who allegedly killed activist Alex Pretti in Minneapolis last February on Sunday. “Minnesota will get accountability even if the…",
+      "titulo": "Spencer Pratt says GOP lost messaging edge: ‘The Republican brand sucks’",
+      "resumen": "Spencer Pratt, the former Los Angeles mayoral candidate and Republican firebrand, said over the weekend the GOP’s messaging and branding are largely to blame for its loss in the 2026 midterm elections. “The Republican…",
       "fuente": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/policy/immigration/4841008/minnesota-senator-agent-charges-not-about-politics/",
-      "fecha": "2026-12-20"
+      "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4841042/spencer-pratt-says-gop-lost-messaging-edge/",
+      "fecha": "2026-12-21"
     },
     {
       "titulo": "Will The Butler Do It?",
@@ -67,28 +67,28 @@
       "fecha": "2026-12-20"
     },
     {
-      "titulo": "The Short Queue: Tocqueville and the Left",
-      "resumen": "Words like “liberal” or “right” or “left” have fluid meanings.",
-      "fuente": "Law & Liberty",
-      "url": "https://lawliberty.org/the-short-queue/the-short-queue-tocqueville-and-the-left/",
-      "fecha": "2026-12-18"
+      "titulo": "Habermas y el liberalismo (III): Estado social y Administrador prestacional",
+      "resumen": "I. Los paradigmas del derecho y la pregunta liberal En la parte final de Facticidad y Validez, Habermas aborda los paradigmas del derecho. Allí explica distintas concepciones que han operado en la modernidad y sitúa el…",
+      "fuente": "Instituto Juan de Mariana",
+      "url": "https://juandemariana.org/habermas-y-el-liberalismo-iii-estado-social-y-administrador-prestacional/",
+      "fecha": "2026-12-17"
     }
   ],
   "diarias": [
     {
-      "titulo": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "resumen": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "fuente": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-20",
+      "titulo": "Israel suspected in Iranian scientist assassination",
+      "resumen": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+      "fuente": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+      "fecha": "2026-12-21",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "Serbia to seek international help over arms factory blast",
-      "resumen": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.",
-      "fuente": "DW",
-      "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
-      "fecha": "2026-12-20",
+      "titulo": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "resumen": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "fuente": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-21",
       "cat": "⚔️ Guerra"
     },
     {
@@ -108,51 +108,51 @@
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "Trump celebrates political defeats of GOP critics: ‘THE TRUMP GRAVEYARD’",
-      "resumen": "President Trump celebrated the ouster of the majority of Republican lawmakers who voted to impeach and convict him over allegations that he incited the Jan. 6, 2021, attacks on the Capitol, calling the group “THE TRUMP…",
+      "titulo": "Trump calls lame-duck period one of history's 'most productive Legislative Sessions'",
+      "resumen": "President Trump called this year’s Congressional lame-duck session one of history’s “most productive Legislative Sessions,” after the Senate failed to advance the Republican-backed $1.15 trillion National Defense…",
       "fuente": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/",
-      "fecha": "2026-12-20",
+      "url": "https://thehill.com/homenews/administration/6293927-trump-lame-duck-period-most-productive-legislative-sessions/",
+      "fecha": "2026-12-21",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "Epstein files might contain ‘embarrassing’ material about Trump, Melania: Massie",
-      "resumen": "Photos from the 1990s and early 2000s have shown the Trumps with Epstein and his convicted sex-trafficking gal pal Ghislaine Maxwell at several parties, but their ties are said to have been severed sometime in the early…",
+      "titulo": "What the Protect College Sports Act really changes in chaotic NCAA landscape",
+      "resumen": "The long-awaited federal legislation is a surprise victory for the NCAA and the Power Four conferences, bringing controversial and much-needed regulation to college athletics.",
       "fuente": "NY Post",
-      "url": "https://nypost.com/2026/12/20/us-news/epstein-files-contain-embarrassing-material-about-trump-melania-massie/",
+      "url": "https://nypost.com/2026/12/20/sports/protect-college-sports-act-explained-nil-transfers-international-players/",
       "fecha": "2026-12-20",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "Intendentes irán a la Corte Suprema contra el gobierno nacional por los subsidios al transporte",
-      "resumen": "Encabezan la movida el cordobés Daniel Passerini y el rosarino Pablo Javkin; el máximo tribunal hace dos meses aceptó un planteo del gobernador bonaerense Kicillof",
+      "titulo": "Javier Milei y sus medidas, en vivo: “Hay que tener una personalidad de titanio para hacer las cosas que corresponden”, dijo el Presidente",
+      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/intendentes-iran-a-la-corte-suprema-contra-el-gobierno-nacional-por-los-subsidios-al-transporte-nid20122026/",
-      "fecha": "2026-12-20",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-hay-que-tener-una-personalidad-de-titanio-para-hacer-las-cosas-nid21122026/",
+      "fecha": "2026-12-21",
       "cat": "🇦🇷 Política argentina"
     },
     {
-      "titulo": "El Gobierno destaca el balance de diciembre y apuesta a prolongar la racha en las últimas semanas",
-      "resumen": "En Casa Rosada resaltan la actividad legislativa del último mes del año y se esperanzan con cerrar las sesiones extraordinarias con la aprobación de las prioridades que fijó el Ejecutivo",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/20/el-gobierno-destaca-el-balance-de-diciembre-y-apuesta-a-prolongar-la-racha-en-las-ultimas-semanas/",
-      "fecha": "2026-12-20",
+      "titulo": "Crece la polémica por la pensión vitalicia de más de $ 1 millón para travestis y trans en la Provincia",
+      "resumen": "La iniciativa impulsada por el oficialismo contempla un haber vitalicio para víctimas de violencia institucional y ahora debe ser debatida en el Senado bonaerense. Desde los bloques opositores anticiparon su rechazo por…",
+      "fuente": "Clarín",
+      "url": "https://www.clarin.com/politica/crece-polemica-pension-vitalicia-1-millon-travestis-trans-provincia_0_x0YKnjwKRs.html",
+      "fecha": "2026-12-21",
       "cat": "🇦🇷 Política argentina"
     },
     {
-      "titulo": "Keiko Fujimori: “Formar parte del Escudo de las Américas ha logrado capturas muy importantes de Los Pulpos y La Jauría”",
-      "resumen": "La presidenta Keiko Fujimori destacó los primeros resultados obtenidos por el Comando Unificado en la lucha contra la delincuencia y el crimen organizado, y resaltó que formar parte del Escudo de las Américas ha…",
-      "fuente": "El Comercio",
-      "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-formar-parte-del-escudo-de-las-americas-ha-logrado-capturas-muy-importantes-de-los-pulpos-y-la-jauria-ultimas-noticia/",
-      "fecha": "2026-12-20",
+      "titulo": "Inspector de la PNP es investigado por presuntos vínculos con organización criminal: mensajes y testimonios lo involucrarían, según Fiscalía",
+      "resumen": "Según los testimonios recogidos por la Fiscalía, Huber Villavicencio habría ofrecido gestionar protección policial a cambio de pagos mensuales de hasta US$10.000. El general rechazó las acusaciones y aseguró que…",
+      "fuente": "Infobae Perú",
+      "url": "https://www.infobae.com/peru/2026/12/21/inspector-de-la-pnp-es-investigado-por-presuntos-vinculos-con-organizacion-criminal-mensajes-y-testimonios-lo-involucrarian-segun-fiscalia/",
+      "fecha": "2026-12-21",
       "cat": "🇵🇪 Política peruana"
     },
     {
-      "titulo": "Alianza Lima vs Olva Latino EN VIVO HOY: punto a punto del partido por fecha 11 de la Liga Peruana de Vóley 2026-27",
-      "resumen": "Las ‘blanquiazules’ cerrarán la primera etapa frente las ‘latinas’ en busca del liderato previo a la siguiente instancia. Sigue las incidencias del vibrante cotejo",
-      "fuente": "Infobae Perú",
-      "url": "https://www.infobae.com/peru/deportes/2026/12/20/alianza-lima-vs-olva-latino-en-vivo-hoy-punto-a-punto-partido-fecha-11-fase-1-liga-peruana-de-voley-2026-2027-resumen-resultado/",
-      "fecha": "2026-12-20",
+      "titulo": "Denuncian que diputados reportan reuniones a las que no asistieron y actividades con fechas que no coinciden en semana de representación",
+      "resumen": "Diputados de diversas bancadas reportaron reuniones a las que no asistieron y actividades con fechas que no coinciden con la semana de representación, lo que pondría en duda la veracidad de lo que consignan en sus…",
+      "fuente": "El Comercio",
+      "url": "https://elcomercio.pe/politica/congreso/denuncian-que-diputados-reportan-reuniones-a-las-que-no-asistieron-y-actividades-con-fechas-que-no-coinciden-en-semana-de-representacion-ultimas-noticia/",
+      "fecha": "2026-12-21",
       "cat": "🇵🇪 Política peruana"
     }
   ]
