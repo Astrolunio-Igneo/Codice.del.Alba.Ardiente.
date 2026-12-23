@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-23T00:25:11+00:00",
+  "actualizado": "2026-12-23T11:23:25+00:00",
   "items": [
+    {
+      "titulo": "Will Incoming Democrats Stand for Peace?",
+      "resumen": "In a couple weeks, Democrats will take firm control of Congress. During the lame duck session, they failed to challenge President Donald Trump and push to defund his Iran misadventure. Come January, they should…",
+      "fuente": "Antiwar.com",
+      "url": "https://original.antiwar.com/doug-bandow/2026/12/22/will-incoming-democrats-stand-for-peace/?utm_source=rss&utm_medium=rss&utm_campaign=will-incoming-democrats-stand-for-peace",
+      "fecha": "2026-12-23"
+    },
     {
       "titulo": "Eisenkot to Ask Trump to Continue Military Aid to Israel",
       "resumen": "Israeli Prime Minister Gadi Eisenkot plans to request that the US continue to provide Israel with $3.8 billion in annual military aid during his first meeting with President Donald Trump. Eisenkot is traveling to the US…",
@@ -16,13 +23,6 @@
       "fecha": "2026-12-22"
     },
     {
-      "titulo": "Tethered to Zionism: No New Leaf for Israel",
-      "resumen": "Israel has elected its fifteenth prime minister since the United Nations General Assembly gave official cover to the colonization of Palestine. Will the new prime minister, Gadi Eisenkot, who for 41 years served in the…",
-      "fuente": "Antiwar.com",
-      "url": "https://original.antiwar.com/reza_behnam/2026/12/21/tethered-to-zionism-no-new-leaf-for-israel/?utm_source=rss&utm_medium=rss&utm_campaign=tethered-to-zionism-no-new-leaf-for-israel",
-      "fecha": "2026-12-22"
-    },
-    {
       "titulo": "Rubio: We Will ‘Accelerate’ Regime Change in Cuba",
       "resumen": "",
       "fuente": "Ron Paul Institute",
@@ -30,27 +30,41 @@
       "fecha": "2026-12-21"
     },
     {
-      "titulo": "Congress Passes Bill Banning Prediction Market Bets on War and Death",
-      "resumen": "Congress has passed bipartisan legislation that would prohibit federally regulated prediction markets from offering bets on war, terrorism, assassinations, and U.S. military operations. The measure now heads to…",
-      "fuente": "Libertarian Institute",
-      "url": "https://libertarianinstitute.org/news/congress-passes-bill-banning-prediction-market-bets-on-war-and-death/?utm_source=rss&utm_medium=rss&utm_campaign=congress-passes-bill-banning-prediction-market-bets-on-war-and-death",
-      "fecha": "2026-12-22"
+      "titulo": "U.S. Officials Blamed Russia’s GRU for the Prva Iskra Blast Before Serbia Found a Cause",
+      "resumen": "The first explosion at the Prva Iskra plant came at about 3:40 a.m. on December 12, strong enough to register as a magnitude 2.8 tremor. When the detonations stopped, houses across the Serbian town of Barič stood…",
+      "fuente": "Antiwar.com",
+      "url": "https://original.antiwar.com/thomas_karat/2026/12/22/u-s-officials-blamed-russias-gru-for-the-prva-iskra-blast-before-serbia-found-a-cause/?utm_source=rss&utm_medium=rss&utm_campaign=u-s-officials-blamed-russias-gru-for-the-prva-iskra-blast-before-serbia-found-a-cause",
+      "fecha": "2026-12-23"
     }
   ],
   "politica": [
     {
-      "titulo": "Federal jury awards nearly $25 million to USC grads over inflated rankings",
-      "resumen": "A federal jury found the University of Southern California liable for deceiving thousands of graduate students by promoting artificially inflated academic rankings to recruit them into its education programs. The jury…",
-      "fuente": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/news/justice/4843204/usc-graduates-inflated-academic-rankings-lawsuit/",
+      "titulo": "A Hoosier in Full",
+      "resumen": "Mitch Daniels’s new memoir reveals the character that allowed him to stay sane in the insane world of politics.",
+      "fuente": "Law & Liberty",
+      "url": "https://lawliberty.org/book-review/a-hoosier-in-full/",
       "fecha": "2026-12-23"
     },
     {
-      "titulo": "Why Supreme Court Term Limits and Age Limits Require a Constitutional Amendment",
-      "resumen": "I support tterm limits, like those recently proposed by Democratic Sen. Elissa Slotkin. But they cannot be enacted by legislation alone.",
+      "titulo": "JD Vance’s Math Problem",
+      "resumen": "The vice president’s attempt to pit a minority of the GOP against the majority doesn’t add up.",
+      "fuente": "National Review",
+      "url": "https://www.nationalreview.com/article/jd-vance-s-math-problem",
+      "fecha": "2026-12-23"
+    },
+    {
+      "titulo": "Three headwinds that hit the economy in 2026",
+      "resumen": "Three major headwinds buffeted the economy in 2026, even though growth was relatively strong and unemployment remained low. High inflation shaped the social and political discourse in the country and led to Democrats…",
+      "fuente": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4840118/three-headwinds-hit-economy-2026/",
+      "fecha": "2026-12-23"
+    },
+    {
+      "titulo": "Trump's Weaponization of Energy Department Grants Fails the 'Rational Basis' Test",
+      "resumen": "The case illustrates the president’s alarming habit of deploying federal agencies against his political opponents.",
       "fuente": "Reason",
-      "url": "https://reason.com/volokh/2026/12/22/why-supreme-court-term-limits-and-age-limits-require-a-constitutional-amendment/",
-      "fecha": "2026-12-22"
+      "url": "https://reason.com/2026/12/23/trumps-weaponization-of-energy-department-grants-fails-the-rational-basis-test/",
+      "fecha": "2026-12-23"
     },
     {
       "titulo": "An Inside Look at the Fox Nation 2026 Patriot Awards: Young Conservatives Are Ready for the Movement’s Future",
@@ -58,101 +72,87 @@
       "fuente": "The Daily Signal",
       "url": "https://www.dailysignal.com/2026/12/22/inside-look-fox-nation-2026-patriot-awards/",
       "fecha": "2026-12-22"
-    },
-    {
-      "titulo": "How Conservatives Think About Inequality",
-      "resumen": "Call it the politics of emulation and effort.",
-      "fuente": "National Review",
-      "url": "https://www.nationalreview.com/article/how-conservatives-think-about-inequality",
-      "fecha": "2026-12-22"
-    },
-    {
-      "titulo": "La izquierda no es dueña del voto LGTBI",
-      "resumen": "Hay una cantinela que reaparece con demasiada frecuencia en la política española: para vivir abiertamente como gay o lesbiana, hay que depositar la confianza política en la izquierda. Ese ruido político resulta…",
-      "fuente": "Instituto Juan de Mariana",
-      "url": "https://juandemariana.org/la-izquierda-no-es-duena-del-voto-lgtbi/",
-      "fecha": "2026-12-22"
     }
   ],
   "diarias": [
     {
-      "titulo": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-      "resumen": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
+      "titulo": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "resumen": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "fuente": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-23",
+      "cat": "⚔️ Guerra"
+    },
+    {
+      "titulo": "Israeli attacks kill at least four people in Gaza",
+      "resumen": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
       "fuente": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
       "fecha": "2026-12-23",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "US: Trump meets new Israeli PM Eisenkot for first time",
-      "resumen": "The two leaders met for the first time since Eisenkot took over as Israel's leader. Trump said that \"there's no immediate plan\" for a new attack on Iran.",
-      "fuente": "DW",
-      "url": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
-      "fecha": "2026-12-22",
-      "cat": "⚔️ Guerra"
-    },
-    {
-      "titulo": "Kimi Antonelli: La fe del campeón mundial de la Fórmula 1",
-      "resumen": "Durante la temporada 2026 del Gran Premio, el joven italiano Andrea Kimi Antonelli, de 20 años, conquistó la Fórmula 1 y el corazón de muchos fanáticos del automovilismo. Con la escudería Mercedes-AMG Petronas consiguió…",
-      "fuente": "Aleteia",
-      "url": "https://es.aleteia.org/2026/12/22/kimi-antonelli-la-fe-del-campeon-mundial-de-la-formula-1/",
-      "fecha": "2026-12-22",
+      "titulo": "Papal Almoner: Christmas changes the way we see the vulnerable",
+      "resumen": "Ahead of Christmas, Archbishop Luis Marín de San Martín, the Papal Almoner, speaks to Vatican News and urges Christians to make room for the poor in our hearts and communities, recalling his recent visit to Ukraine and…",
+      "fuente": "Vatican News (EN)",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/christmas-papal-almoner-archbishop-marin-san-martin-interview.html",
+      "fecha": "2026-12-23",
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "Venezuela: El presidente del episcopado espera una Navidad de reconciliación",
-      "resumen": "Seis meses después del terremoto que dejó más de 6.500 muertos, monseñor Jesús González de Zárate Salas relata la Navidad de un pueblo que encuentra esperanza en la fe y la solidaridad. El indulto del gobierno a más de…",
+      "titulo": "Parolin en el hospital Bambino Gesù: «Les traigo la bendición del Papa León»",
+      "resumen": "El cardenal Secretario de Estado visitó la tarde de este 22 de diciembre, el hospital pediátrico Bambino Gesù de Roma, para reunirse con médicos, personal administrativo y pequeños pacientes. «El hospital», dijo, «es el…",
       "fuente": "Vatican News",
-      "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/presidente-episocpado-de-venezuela-espera-navidad-reconciliacion.html",
-      "fecha": "2026-12-22",
+      "url": "https://www.vaticannews.va/es/vaticano/news/2026-12/parolin-en-el-hospital-bambino-gesu-les-traigo-la-bendicion-de.html",
+      "fecha": "2026-12-23",
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "Corey Lewandowski caught on video flashing federal badge at hotel to see Kristi Noem — months after leaving government",
-      "resumen": "The video showed Lewandowski holding up the badge and federal ID months after leaving his DHS role.",
-      "fuente": "NY Post",
-      "url": "https://nypost.com/2026/12/22/us-news/corey-lewandowski-caught-on-video-flashing-federal-badge-at-hotel-check-in-to-see-kristi-noem/",
-      "fecha": "2026-12-22",
+      "titulo": "Anti-Israel campaigners suffer setback as major union blocks pension divestment push — for now",
+      "resumen": "New York City teachers' pension divestment push targets Israeli corporations as 419 delegates back advancing the UFT resolution before its defeat.",
+      "fuente": "Fox News",
+      "url": "https://www.foxnews.com/politics/anti-israel-campaigners-suffer-setback-major-union-blocks-pension-divestment-push-for-now",
+      "fecha": "2026-12-23",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "MAGA radio host digs into Trump Jr., Vance for wanting to take GOP 'back'",
-      "resumen": "Conservative radio host Sid Rosenberg dug into Donald Trump Jr. and Vice President Vance on Monday for saying at the Turning Point USA (TPUSA) conference over the weekend they want to take the Republican Party \"back.\"…",
+      "titulo": "Vance faces hurdles to winning Rupert Murdoch media primary",
+      "resumen": "Vice President Vance is taking hits from The Wall Street Journal and some hosts on Fox News over his criticism of GOP strategy in the midterms, raising questions about his ability to win the so-called Murdoch primary…",
       "fuente": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6298379-rosenberg-vance-trump-jr-gop-reclaiming/",
+      "url": "https://thehill.com/homenews/administration/6297974-fox-wall-street-journal-vance/",
       "fecha": "2026-12-23",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "Diputados: el oficialismo sancionó un paquete de proyectos económicos y debate cinco tratados internacionales",
-      "resumen": "El Gobierno logró convertir en ley cambios en materia de cabotaje, un nuevo mercado de carbono y una iniciativa para combatir el juego ilegal; continúa la sesión",
+      "titulo": "Las medidas de Javier Milei, EN VIVO: el Presidente dijo que 2027 será “un año de crecimiento”",
+      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-busca-convertir-en-ley-el-presupuesto-2027-y-el-super-rigi-en-una-sesion-con-nid22122026/",
+      "url": "https://www.lanacion.com.ar/politica/las-medidas-de-javier-milei-en-vivo-el-presidente-dijo-que-2027-sera-un-ano-de-crecimiento-nid23122026/",
       "fecha": "2026-12-23",
       "cat": "🇦🇷 Política argentina"
     },
     {
-      "titulo": "Uno por uno, quiénes acompañaron a Javier Milei en el mensaje de fin de año que dio por cadena nacional",
-      "resumen": "Con todo su equipo de ministros presente, el Presidente agradeció a la ciudadanía por sobrellevar 18 meses difíciles. Además, en su discurso repasó la caída de la pobreza al 30% y advirtió que un shock político interno…",
+      "titulo": "Javier Milei reconoció que el 2026 fue difícil y garantizó que el Gobierno tiene reservas para evitar inestabilidad durante el año electoral",
+      "resumen": "Por cadena nacional, el Presidente admitió que su gestión no pudo cumplir con las expectativas que había generado los últimos 18 meses. A partir del respaldo económico y la estrategia en el interior del país, el Poder…",
       "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/23/uno-por-uno-quienes-acompanaron-a-javier-milei-en-el-mensaje-de-fin-de-ano-que-dio-por-cadena-nacional/",
+      "url": "https://www.infobae.com/politica/2026/12/23/la-paradoja-de-los-18-meses-y-todos-los-mensajes-electorales-de-milei-antes-del-2027/",
       "fecha": "2026-12-23",
       "cat": "🇦🇷 Política argentina"
     },
     {
-      "titulo": "Citan a Julio Velarde para informar acciones tras fallas de Interbank: Congreso también llamó a la SBS e Indecopi",
-      "resumen": "La sesión extraordinaria evaluará las fallas que afectaron los canales digitales de la entidad financiera y las medidas adoptadas por los organismos supervisores, mientras persisten las dificultades para realizar…",
-      "fuente": "Infobae Perú",
-      "url": "https://www.infobae.com/peru/2026/12/22/citan-a-julio-velarde-para-informar-acciones-tras-fallas-de-interbank-congreso-tambien-llamo-al-sbs-e-indecopi/",
+      "titulo": "Más de S/770 mil en pagos a trabajadores: el costo para el Estado de los despachos de los diputados suspendidos",
+      "resumen": "Julián Pérez Mallqui y Heber López fueron suspendidos por 120 días de legislatura, pero sus despachos parlamentarios podrían seguir generando gastos al Estado. El pago de sus trabajadores representaría más de S/770 mil…",
+      "fuente": "El Comercio",
+      "url": "https://elcomercio.pe/politica/mas-de-s770-mil-en-pagos-a-trabajadores-el-costo-para-el-estado-de-los-despachos-de-dos-diputados-suspendidos-noticia/",
       "fecha": "2026-12-23",
       "cat": "🇵🇪 Política peruana"
     },
     {
-      "titulo": "Inauguran módulo fronterizo entre Perú y Bolivia para fortalecer control contra el crimen transnacional",
-      "resumen": "El jefe del Gabinete Ministerial, Luis Galarreta, encabezó la inauguración del Módulo Temporal Fronterizo Extrema-San Lorenzo, infraestructura binacional que permitirá ordenar el tránsito de personas y mercancías…",
-      "fuente": "El Comercio",
-      "url": "https://elcomercio.pe/politica/gobierno/luis-galarreta-inauguran-modulo-fronterizo-entre-peru-y-bolivia-para-fortalecer-control-contra-el-crimen-transnacional-ultimas-noticia/",
-      "fecha": "2026-12-22",
+      "titulo": "Tribunal Constitucional no alcanza votos para declarar inconstitucional la Ley de Amnistía para policias y militares",
+      "resumen": "La decisión se adoptó al no alcanzarse los cinco votos necesarios para declarar inconstitucional la Ley 32419. Cuatro magistrados respaldaron la demanda y tres votaron por desestimarla.",
+      "fuente": "La República",
+      "url": "https://larepublica.pe/politica/2026/12/22/tribunal-constitucional-no-alcanza-votos-para-declarar-inconstitucional-la-ley-de-amnistia-para-policias-y-militares-hnews-2051456",
+      "fecha": "2026-12-23",
       "cat": "🇵🇪 Política peruana"
     }
   ]
