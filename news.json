@@ -1,18 +1,18 @@
 {
-  "actualizado": "2026-12-24T00:12:54+00:00",
+  "actualizado": "2026-12-24T11:23:22+00:00",
   "items": [
+    {
+      "titulo": "China, Africa, the Economy: A Year In Review and 2027 Predictions",
+      "resumen": "2026 began with hopes that Washington and Beijing might stabilize relations after years of escalating hostility. And while there were moments of diplomatic warmth and temporary accommodation, the underlying sources of…",
+      "fuente": "Libertarian Institute",
+      "url": "https://libertarianinstitute.org/articles/china-africa-the-economy-a-year-in-review-and-2027-predictions/?utm_source=rss&utm_medium=rss&utm_campaign=china-africa-the-economy-a-year-in-review-and-2027-predictions",
+      "fecha": "2026-12-24"
+    },
     {
       "titulo": "Trump Is Trying To Deport Somali Refugees for a Problem His Administration Created",
       "resumen": "The policy also relies on a foreign policy justification when it appears to have little to do with foreign policy.",
       "fuente": "Reason",
       "url": "https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/",
-      "fecha": "2026-12-23"
-    },
-    {
-      "titulo": "Trump Says There Are No Immediate Plans to Attack Iran",
-      "resumen": "Following his first meeting with Israeli Prime Minister Gadi Eisenkot, President Donald Trump said the US had no immediate plans to attack Iran. “We’ll see what happens. There’s no immediate plan. We’re not looking for…",
-      "fuente": "Libertarian Institute",
-      "url": "https://libertarianinstitute.org/news/trump-says-there-are-no-immediate-plans-to-attack-iran/?utm_source=rss&utm_medium=rss&utm_campaign=trump-says-there-are-no-immediate-plans-to-attack-iran",
       "fecha": "2026-12-23"
     },
     {
@@ -23,27 +23,34 @@
       "fecha": "2026-12-23"
     },
     {
+      "titulo": "For Decades, Toys Got Cheaper. Then Came the Tariffs.",
+      "resumen": "Trade barriers and rising oil prices are making this Christmas more expensive for families.",
+      "fuente": "Cato Recent Op-eds",
+      "url": "https://www.cato.org/commentary/decades-toys-got-cheaper-then-came-tariffs",
+      "fecha": "2026-12-22"
+    },
+    {
       "titulo": "Rubio: We Will ‘Accelerate’ Regime Change in Cuba",
       "resumen": "",
       "fuente": "Ron Paul Institute",
       "url": "https://ronpaulinstitute.org/rubio-we-will-accelerate-regime-change-in-cuba/",
       "fecha": "2026-12-21"
-    },
-    {
-      "titulo": "12/21/26 Dave DeCamp on the Regime Change in Israel and Trump’s Next Move on Cuba",
-      "resumen": "﻿ Download Audio. Dave DeCamp returns to the show to discuss the latest news. He and Scott talk about the recent arms package to Israel, Netanyahu’s fall from power, the latest from Lebanon, Trump’s growing interest in…",
-      "fuente": "Libertarian Institute",
-      "url": "https://libertarianinstitute.org/uncategorized/12-21-26-dave-decamp-on-the-regime-change-in-israel-and-trumps-next-move-on-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=12-21-26-dave-decamp-on-the-regime-change-in-israel-and-trumps-next-move-on-cuba",
-      "fecha": "2026-12-23"
     }
   ],
   "politica": [
     {
-      "titulo": "Texas court says TikTok violated state parental controls law",
-      "resumen": "TikTok violated Texas’s state law by failing to enact parental controls over minors’ social media accounts, Attorney General Ken Paxton announced on Tuesday. The Texas legislature passed the Securing Children Online…",
+      "titulo": "Think Twice About Cuba",
+      "resumen": "A Cuban regime change effort requires extensive post-invasion planning — and should involve public debate and an affirmative vote in Congress.",
+      "fuente": "National Review",
+      "url": "https://www.nationalreview.com/article/think-twice-about-cuba1",
+      "fecha": "2026-12-24"
+    },
+    {
+      "titulo": "Burned by Iran, Trump still likely to attack Cuba",
+      "resumen": "President Donald Trump is ramping up the pressure on Cuba. The U.S. military is deploying hundreds of Marines to Guantanamo Bay in southeastern Cuba for “training” exercises. These deployments are plainly designed to…",
       "fuente": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/policy/technology/4844097/texas-court-tiktok-violated-state-parental-controls-law/",
-      "fecha": "2026-12-23"
+      "url": "https://www.washingtonexaminer.com/in_focus/4839669/burned-by-iran-trump-still-likely-attack-cuba/",
+      "fecha": "2026-12-24"
     },
     {
       "titulo": "Government Free to Restrict Teachers' Posters on Middle School Walls",
@@ -65,94 +72,87 @@
       "fuente": "Law & Liberty",
       "url": "https://lawliberty.org/book-review/a-hoosier-in-full/",
       "fecha": "2026-12-23"
-    },
-    {
-      "titulo": "JD Vance’s Math Problem",
-      "resumen": "The vice president’s attempt to pit a minority of the GOP against the majority doesn’t add up.",
-      "fuente": "National Review",
-      "url": "https://www.nationalreview.com/article/jd-vance-s-math-problem",
-      "fecha": "2026-12-23"
     }
   ],
   "diarias": [
     {
-      "titulo": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-      "resumen": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
-      "fuente": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-      "fecha": "2026-12-24",
-      "cat": "⚔️ Guerra"
-    },
-    {
-      "titulo": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "resumen": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "titulo": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "resumen": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
       "fuente": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-23",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-24",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "House Democrats confirm plans to push abortion bills in first 100 days",
-      "resumen": "House Majority Leader-elect Katherine Clark says Democrats will “treat reproductive freedom as the urgent priority and basic human right that it is.”",
-      "fuente": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/house-democrats-confirm-plans-to-push-abortion-bills-in-first-100-days",
-      "fecha": "2026-12-23",
+      "titulo": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+      "resumen": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
+      "fuente": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+      "fecha": "2026-12-24",
+      "cat": "⚔️ Guerra"
+    },
+    {
+      "titulo": "Cardinal Pizzaballa: Christmas means rediscovering desire to begin anew",
+      "resumen": "In their Christmas messages, the Latin Patriarch of Jerusalem and the Custos of the Holy Land encourage Christians to hold on to the hope that a different future is possible, inviting everyone to let go of fear and work…",
+      "fuente": "Vatican News (EN)",
+      "url": "https://www.vaticannews.va/en/church/news/2026-12/christmas-message-holy-land-cardinal-pizzaballa-ielpo.html",
+      "fecha": "2026-12-24",
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "Preguntas incómodas en la cena de Navidad: ¿cómo responder?",
-      "resumen": "La mesa está servida, todos esperan la cena, las conversaciones fluyen y, de pronto, algún familiar lanza una pregunta que nadie esperaba. Puede ser sobre tu vida sentimental, tu trabajo, hijos, economía o incluso tu…",
-      "fuente": "Aleteia",
-      "url": "https://es.aleteia.org/2026/12/23/preguntas-incomodas-en-la-cena-de-navidad-como-responder/",
-      "fecha": "2026-12-23",
+      "titulo": "Cárceles: en Livorno, el arte de los pesebres que hace sentir libres",
+      "resumen": "La iniciativa surgió hace cuatro años cuando trasladaron a la provincia toscana, desde Asti, a un recluso que se había destacado por sus habilidades artísticas. El Garante municipal Solimano: «No es solo un taller de…",
+      "fuente": "Vatican News",
+      "url": "https://www.vaticannews.va/es/mundo/news/2026-12/carceles-livorno-el-arte-de-los-pesebres-que-hace-sentir-libres.html",
+      "fecha": "2026-12-24",
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "Families of murder victims blast Gavin Newsom’s pope-inspired death row decision: ‘We know what Jesus would do’",
-      "resumen": "Gov. Gavin Newsom revealed that a conversation with the pope at the Vatican helped convince him to commute the sentences all of California’s 548 death row inmates.",
-      "fuente": "NY Post",
-      "url": "https://nypost.com/2026/12/23/us-news/gavin-newsom-slammed-for-citing-pope-in-mass-commutations/",
-      "fecha": "2026-12-23",
+      "titulo": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
+      "resumen": "House Democrats tap litigator David O'Neil to lead their legal team, setting up investigations, subpoenas and litigation against the Trump White House.",
+      "fuente": "Fox News",
+      "url": "https://www.foxnews.com/politics/house-dems-show-hand-tap-lawyer-history-battling-trump-from-impeachment-sanctuary-cities",
+      "fecha": "2026-12-24",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
-      "resumen": "Presidential library foundations do not have to disclose their donors. Democrats have many questions about Trump's foundation, and are poised to use their oversight powers to press for answers.",
+      "titulo": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+      "resumen": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
       "fuente": "NPR",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
-      "fecha": "2026-12-23",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+      "fecha": "2026-12-24",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "Entrevista de Pedro Rosemblat a Javier Milei, EN VIVO: los detalles",
-      "resumen": "El Presidente dialogó con el streamer en Balcarce 50; los momentos destacados del encuentro y qué dijo el comunicador luego del reportaje",
+      "titulo": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente",
+      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/entrevista-de-javier-milei-y-pedro-rosemblat-en-vivo-hora-temas-y-donde-verla-nid23122026/",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-las-repercusiones-de-todo-el-arco-politico-sobre-la-entrevista-nid24122026/",
       "fecha": "2026-12-24",
       "cat": "🇦🇷 Política argentina"
     },
     {
-      "titulo": "Pedro Rosemblat habló tras la entrevista: “No nos propusimos resolver lo que el peronismo no puede, que es ganarle a Milei”",
-      "resumen": "El conductor de Gelatina hizo una reflexión luego del mano a mano con el Presidente, le agradeció a su equipo y la comunidad de su canal, y le respondió a quienes lo cuestionaron desde antes de que se realice el…",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/24/pedro-rosemblat-hablo-tras-la-entrevista-no-nos-propusimos-resolver-lo-que-el-peronismo-no-puede-que-es-ganarle-a-milei/",
+      "titulo": "Con \"El Javo\", \"La jefa\" y \"Toto\": lanzaron un videojuego donde los políticos deben resolver la grieta con sus superpoderes",
+      "resumen": "Argentina Stream Fighter se llama el videojuego donde 24 políticos argentinos fueron personificados como luchadores. Desde los superpoderes de los personajes hasta la música y los escenarios, todo está inspirado en los…",
+      "fuente": "Clarín",
+      "url": "https://www.clarin.com/politica/javo-jefa-toto-lanzaron-videojuego-politicos-deben-resolver-grieta-superpoderes_0_qRWNsto4Fs.html",
       "fecha": "2026-12-24",
       "cat": "🇦🇷 Política argentina"
     },
     {
-      "titulo": "Jorge Nieto: Fiscalía pide más de 10 años de cárcel por presunto lavado de activos en caso Villarán",
-      "resumen": "La acusación fiscal atribuye al líder del Partido del Buen Gobierno la presunta recepción de US$120.000 por asesorías políticas a la exalcaldesa de Lima. En una entrevista de 2020, el excandidato presidencial rechazó…",
-      "fuente": "La República",
-      "url": "https://larepublica.pe/politica/2026/12/23/jorge-nieto-fiscalia-pide-mas-de-10-anos-de-carcel-por-presunto-lavado-de-activos-en-caso-villaran-hnews-1706968",
-      "fecha": "2026-12-23",
+      "titulo": "El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?",
+      "resumen": "La primera etapa del gobierno de Keiko Fujimori no solo ha estado marcada por la solicitud de facultades, la crisis de inseguridad y El Niño, sino también por la declaratoria en reorganización de, al menos, siete…",
+      "fuente": "El Comercio",
+      "url": "https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/",
+      "fecha": "2026-12-24",
       "cat": "🇵🇪 Política peruana"
     },
     {
-      "titulo": "Universidad César Vallejo levanta un nuevo proyecto pensando en el ascenso a Liga 1: fichó a Franco Saravia, Ignacio Barrios y Janio Pósito",
-      "resumen": "El área deportiva de la UCV da inicio a la reforma de su plantilla sumando a futbolistas con pasado en la máxima categoría. Cada demarcación está muy bien cubierta para encarar la Liga 2 2027",
+      "titulo": "Perú, Chile y Ecuador frente a El Niño, ¿cómo están respondiendo sus políticas pesqueras?",
+      "resumen": "La producción del sector se redujo 38 % frente al mismo lapso de 2025, según el Ministerio de la Producción, mientras El Niño alteró la temperatura marina y la distribución de recursos",
       "fuente": "Infobae Perú",
-      "url": "https://www.infobae.com/peru/deportes/2026/12/23/universidad-cesar-vallejo-levanta-un-nuevo-proyecto-pensando-en-el-ascenso-a-liga-1-ficho-a-franco-saravia-ignacio-barrios-y-janio-posito/",
-      "fecha": "2026-12-23",
+      "url": "https://www.infobae.com/peru/2026/12/24/peru-chile-y-ecuador-frente-a-el-nino-como-estan-respondiendo-sus-politicas-pesqueras/",
+      "fecha": "2026-12-24",
       "cat": "🇵🇪 Política peruana"
     }
   ]
