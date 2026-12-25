@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T15:39:19+00:00",
+  "actualizado": "2026-12-25T21:16:51+00:00",
   "items": [
     {
       "titulo": "Ban on Chinese Cars Is Driven by Protectionism, Not National Security",
@@ -39,10 +39,10 @@
   ],
   "politica": [
     {
-      "titulo": "Federal judge orders ICE to share detainees’ locations",
-      "resumen": "A federal judge ruled Thursday that the Trump administration must stop concealing the location of some immigration detainees from a public-facing database maintained by Immigration and Customs Enforcement. Federal…",
+      "titulo": "Give a child a biography",
+      "resumen": "My daughter knows what happens in our house or in the car when Jimmy Buffett comes on the radio: Dad sings along and sometimes dances. So when I brought home a Little Golden Book about Jimmy Buffett, she wanted to read…",
       "fuente": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/policy/immigration/4844667/federal-judge-orders-ice-share-detainees-locations/",
+      "url": "https://www.washingtonexaminer.com/in_focus/4844349/children-education-reading-biographies-american-history/",
       "fecha": "2026-12-25"
     },
     {
@@ -76,20 +76,28 @@
   ],
   "diarias": [
     {
-      "titulo": "Finland says it likely shot down an armed Russian cruise missile",
-      "resumen": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-      "fuente": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+      "titulo": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+      "resumen": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
+      "fuente": "DW",
+      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
       "fecha": "2026-12-25",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "Why are tensions high between the US and Cuba right now?",
-      "resumen": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "fuente": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "titulo": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "resumen": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+      "fuente": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
       "fecha": "2026-12-25",
       "cat": "⚔️ Guerra"
+    },
+    {
+      "titulo": "Urbi et Orbi: León XIV llama a la humanidad a un «despertar» ante la violencia generalizada",
+      "resumen": "En su mensaje de Navidad, León XIV ofreció una reflexión sobre las situaciones de sufrimiento humano en todo el mundo, lamentando en varias ocasiones un clima generalizado de «violencia», durante la bendición «Urbi et…",
+      "fuente": "Aleteia",
+      "url": "https://es.aleteia.org/2026/12/25/urbi-et-orbi-leon-xiv-llama-a-la-humanidad-a-un-despertar-ante-la-violencia-generalizada/",
+      "fecha": "2026-12-25",
+      "cat": "⛪ Iglesia católica"
     },
     {
       "titulo": "The Christmas Truce of 1914: Here’s what really happened",
@@ -100,58 +108,50 @@
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "Pope: Christmas awakens us from the slumber behind ‘so many tragedies’",
-      "resumen": "During the traditional Christmas “Urbi et Orbi” message, Pope Leo XIV urges everyone to wake up “from the slumber of reason and responsibility” that lies at the root of the many forms of darkness shrouding the world…",
-      "fuente": "Vatican News (EN)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html",
-      "fecha": "2026-12-25",
-      "cat": "⛪ Iglesia católica"
-    },
-    {
-      "titulo": "Netanyahu's outrageous behavior continues to incite riots",
-      "resumen": "Many of the most radical West Bank settlers known as “the hilltop youth” were bussed in to Tel Aviv to join the protests.",
+      "titulo": "Diesel below $5 for first time in months",
+      "resumen": "Average national prices of a gallon of diesel fell below $5 on Thursday for the first time in months, according to the AAA. Diesel prices spiked in September to AAA’s highest recorded average price at $6.52. Since then…",
       "fuente": "The Hill",
-      "url": "https://thehill.com/opinion/international/6297995-fake-blue-white-iran-strike-claims/",
+      "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/",
       "fecha": "2026-12-25",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "Finland says ‘highly likely’ it shot down Russian cruise missile in Putin’s latest test of NATO",
-      "resumen": "Top officials in Finland have alleged that the object it shot down on Wednesday was most likely a Russian cruise missile that violated the NATO country's airspace.",
+      "titulo": "Automatic military draft registration for young men sparks fear and outrage as Trump threatens Iran",
+      "resumen": "American men between the ages of 18 and 25 are now being automatically registered into the military draft pool, sparking renewed fears about conscription among parents as conflict in Iran and elsewhere rages on.",
       "fuente": "NY Post",
-      "url": "https://nypost.com/2026/12/25/us-news/finland-says-highly-likely-it-shot-down-russian-cruise-missile-in-vladimir-putins-latest-test-of-nato/",
+      "url": "https://nypost.com/2026/12/25/us-news/automatic-military-draft-registration-sparks-fears-and-outrage-as-trump-threatens-iran/",
       "fecha": "2026-12-25",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "Javier Milei y sus medidas, en vivo: “El realineamiento con EE.UU. va a provocar que recuperemos las Malvinas”, dijo el Presidente",
-      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-realineamiento-con-eeuu-va-a-provocar-que-recuperemos-las-nid25122026/",
-      "fecha": "2026-12-25",
-      "cat": "🇦🇷 Política argentina"
-    },
-    {
-      "titulo": "Irán y Hamas cuestionaron a Milei tras sus dichos con Pedro Rosemblat sobre Israel y los palestinos",
-      "resumen": "El vocero de la Cancillería iraní cuestionó el \"seguidismo\" del Presidente hacia Israel y citó a Borges. El de Hamas, Hazem Qasem, calificó sus dichos de \"estrepitoso declive moral y político\". Leer más",
+      "titulo": "La intervención del PAMI Santa Cruz tras la muerte de Kruger expone un problema estructural del organismo sobre controles internos",
+      "resumen": "El Gobierno utilizó esta herramienta administrativa por primera vez en su gestión, pero en varias jurisdicciones ya hubo que corregir irregularidades y reorganizar su estructura. Leer más",
       "fuente": "Perfil",
-      "url": "https://www.perfil.com/politica/iran-y-hamas-cuestionaron-a-milei-tras-sus-dichos-con-rosemblat-aFK1m0C0mY2K",
+      "url": "https://www.perfil.com/politica/la-intervencion-del-pami-santa-cruz-tras-la-muerte-de-kruger-expone-un-problema-estructural-del-organismo-sobre-controles-internos-akMTM2c19Nak",
       "fecha": "2026-12-25",
       "cat": "🇦🇷 Política argentina"
     },
     {
-      "titulo": "Las votaciones más polémicas del Congreso bicameral 2026: desde la elección del presidente del Senado hasta salvar a Espá",
-      "resumen": "Los primeros cinco meses del Congreso fueron cuestionados por la votación en la delegación de facultades al Ejecutivo, el blindaje al canciller Carlos Espá por ausencias de la oposición y la Ley MAPE. Además, hubo dos…",
+      "titulo": "Ambientalistas advierten que la ley de mercado de carbono que aprobó el Congreso carece de garantías suficientes",
+      "resumen": "La norma aprobada casi sin debate podría permitir que otras naciones usen los créditos generados en territorio argentino para cumplir sus metas, dejando al país sin margen para honrar sus compromisos asumidos bajo el…",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/25/ambientalistas-advierten-que-la-ley-de-mercado-de-carbono-que-aprobo-el-congreso-carece-de-garantias-suficientes/",
+      "fecha": "2026-12-25",
+      "cat": "🇦🇷 Política argentina"
+    },
+    {
+      "titulo": "Caso Heber López: Corte Suprema desaprueba acuerdo con Fiscalía para condenarlo por 5 meses por conducir ebrio",
+      "resumen": "El juez Juan Carlos Checkley consideró que la Fiscalía no evaluó suficientemente la presunta fuga del parlamentario durante la intervención policial ni el choque contra un patrullero. Tampoco se consideró el hecho como…",
       "fuente": "La República",
-      "url": "https://larepublica.pe/politica/2026/12/25/las-votaciones-mas-polemicas-del-congreso-bicameral-2026-desde-la-eleccion-del-presidente-del-senado-hasta-salvar-a-espa-hnews-987390",
+      "url": "https://larepublica.pe/politica/2026/12/25/caso-heber-lopez-corte-suprema-desaprueba-acuerdo-con-fiscalia-para-condenarlo-por-5-meses-por-conducir-ebrio-hnews-1208025",
       "fecha": "2026-12-25",
       "cat": "🇵🇪 Política peruana"
     },
     {
-      "titulo": "Luis Galarreta viaja a EE.UU. para participar en evento del Escudo de las Américas en representación de Keiko Fujimori",
-      "resumen": "El Presidente del Consejo de Ministros y Primer Vicepresidente de la República, Luis Galarreta, viajará a la ciudad de Palm Beach, Estados Unidos, del 29 al 30 de diciembre para participar en la Cena de Líderes del…",
-      "fuente": "El Comercio",
-      "url": "https://elcomercio.pe/politica/gobierno/luis-galarreta-viaja-a-estados-unidos-en-representacion-de-keiko-fujimori-tras-su-declinacion-a-participar-en-evento-por-el-fenomeno-el-nino-ultimas-noticia/",
+      "titulo": "Carretera Central continúa afectada por huaico en Huarochirí: estas son las cinco vías alternas para evitar el bloqueo",
+      "resumen": "El deslizamiento de lodo y rocas en San Mateo de Huanchor interrumpió la circulación en ambos sentidos de la vía y dejó a numerosos viajeros sin poder continuar su recorrido",
+      "fuente": "Infobae Perú",
+      "url": "https://www.infobae.com/peru/2026/12/25/carretera-central-continua-afectada-por-huaico-en-huarochiri-estas-son-las-cinco-vias-alternas-para-evitar-el-bloqueo/",
       "fecha": "2026-12-25",
       "cat": "🇵🇪 Política peruana"
     }
