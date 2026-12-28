@@ -597,6 +597,9 @@ html[data-theme=dark] .td-nav input[type=date]{color-scheme:dark}
   #pomo.fs #pmor{display:none}
 }
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#101c3a">
+<link rel="icon" href="icon-192.png">
 </head>
 <body>
 <div id="bg"></div>
@@ -2209,5 +2212,6 @@ try{const v=parseFloat(localStorage.getItem("medieval-voz"));if(v>=0&&v<=1)vozVo
   if(r&&rb)r.onclick=()=>rb.click();
 })();
 </script>
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
 </body>
 </html>

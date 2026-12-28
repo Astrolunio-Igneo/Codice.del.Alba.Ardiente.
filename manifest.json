@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "Códice del Alba Ardiente",
+  "short_name": "Códice",
+  "description": "Calendario medieval 2026-2030 con radio y noticias.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101c3a",
+  "theme_color": "#101c3a",
+  "categories": [
+    "lifestyle",
+    "news",
+    "music"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
