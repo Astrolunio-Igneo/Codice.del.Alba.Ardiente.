@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-31T06:04:54+00:00",
+  "actualizado": "2026-12-31T16:18:55+00:00",
   "items": [
+    {
+      "titulo": "2026 Was a Strange and Extraordinary Year for the Death Penalty in America",
+      "resumen": "A woman in Tennessee survived a botched execution attempt, and the Defense Department briefly planned to livestream a military execution by firing squad.",
+      "fuente": "Reason",
+      "url": "https://reason.com/2026/12/31/2026-was-a-strange-and-extraordinary-year-for-the-death-penalty-in-america/",
+      "fecha": "2026-12-31"
+    },
     {
       "titulo": "What Are Israelis Actually Fighting About?",
       "resumen": "It is becoming increasingly difficult to look at what is happening in the streets of Israel without recognizing the echoes of history. We are witnessing a mass mobilization of a violent, supremacist…",
@@ -23,13 +30,6 @@
       "fecha": "2026-12-30"
     },
     {
-      "titulo": "Trump's Strikes Against Cuba Might Be Even Less Popular Than His War With Iran",
-      "resumen": "Two polls show clear majorities of Americans oppose the strikes, and few believe the White House is telling the truth about the attack.",
-      "fuente": "Reason",
-      "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/",
-      "fecha": "2026-12-30"
-    },
-    {
       "titulo": "What to Make of President Trump’s Trade War Against All?",
       "resumen": "Tariffs are simply taxes, in this case on trade. The vast bulk of the burden falls on Americans, both consumers and producers.",
       "fuente": "Cato Recent Op-eds",
@@ -39,10 +39,31 @@
   ],
   "politica": [
     {
-      "titulo": "Commerce Department denies role in TikTok settlement with Justice Department",
-      "resumen": "The Commerce Department denied playing any role in TikTok’s $400 million settlement with the Justice Department after two Senate Democrats asked questions about how the initial $300 million payment was reportedly routed…",
+      "titulo": "Copper prices soar overnight after Trump installs new 15% tariff",
+      "resumen": "President Donald Trump approved a 15% tariff on copper imports late Wednesday night, spiking prices for the metal in early-hours trading Thursday morning. A 15% Section 232 tariff on all refined copper imports will go…",
       "fuente": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/news/justice/4848520/commerce-department-tiktok-settlement-doj/",
+      "url": "https://www.washingtonexaminer.com/news/white-house/4848807/copper-prices-soar-overnight-15-percent-tariff-trump/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "titulo": "How Trump’s Interventions Are Worse Than Iraq",
+      "resumen": "Trump and his aides have yet to assemble a plausible case of imminent danger.",
+      "fuente": "National Review",
+      "url": "https://www.nationalreview.com/article/how-trump-s-interventions-are-worse-than-iraq",
+      "fecha": "2026-12-31"
+    },
+    {
+      "titulo": "No Pseudonymity for Grad Students Suing Over Cancellation of USAID Fellowship Program Aimed at \"Boosting Diversity at USAID\"",
+      "resumen": "From Court of Federal Claims Judge Edward Meyers yesterday in Doe Nos. 1-5 v. U.S. (for more on the program,… The post No Pseudonymity for Grad Students Suing Over Cancellation of USAID Fellowship Program Aimed at…",
+      "fuente": "Reason",
+      "url": "https://reason.com/volokh/2026/12/31/no-pseudonymity-for-grad-students-suing-over-cancellation-of-usaid-fellowship-program-aimed-at-boosting-diversity-at-usaid/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "titulo": "The Populist Pincer",
+      "resumen": "This year, classical liberalism has faced pressure from all sides.",
+      "fuente": "Law & Liberty",
+      "url": "https://lawliberty.org/the-populist-pincer/",
       "fecha": "2026-12-31"
     },
     {
@@ -51,77 +72,64 @@
       "fuente": "The Daily Signal",
       "url": "https://www.dailysignal.com/2026/12/30/dewine-vetoes-bill-banned-dei-ohios-k-12-schools/",
       "fecha": "2026-12-30"
-    },
-    {
-      "titulo": "Psilocybin Therapy Could Get FDA Approval in 2027. But Will You Be Able To Get It?",
-      "resumen": "Even if COMP360 wins approval, the federal rules that come with it could limit access.",
-      "fuente": "Reason",
-      "url": "https://reason.com/2026/12/30/psilocybin-therapy-could-get-fda-approval-in-2027-but-will-you-be-able-to-get-it/",
-      "fecha": "2026-12-30"
-    },
-    {
-      "titulo": "The Cuba Attack’s Opponents Are as Unpersuasive as Its Advocates",
-      "resumen": "Objections to Trump’s coercive diplomacy look less prudential and more ideological.",
-      "fuente": "National Review",
-      "url": "https://www.nationalreview.com/article/the-cuba-attack-s-opponents-are-as-unpersuasive-as-its-advocates",
-      "fecha": "2026-12-30"
-    },
-    {
-      "titulo": "A Libéral for France?",
-      "resumen": "David Lisnard may be able to attain the presidency, but reforming French politics will be far more difficult.",
-      "fuente": "Law & Liberty",
-      "url": "https://lawliberty.org/a-liberal-for-france/",
-      "fecha": "2026-12-30"
     }
   ],
   "diarias": [
     {
-      "titulo": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "resumen": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "fuente": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "titulo": "After US airstrikes, an uneasy calm in Havana",
+      "resumen": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
+      "fuente": "DW",
+      "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf",
       "fecha": "2026-12-31",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "Israeli president condemns racist attacks against Arab minority",
-      "resumen": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
+      "titulo": "Palestinian-American detained by Israel on hunger strike, says family",
+      "resumen": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
       "fuente": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+      "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
       "fecha": "2026-12-31",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "Sacerdote bielorruso en Roma: «Considero mi vocación un don recibido para ser devuelto»",
-      "resumen": "A pesar del régimen soviético y de años de ateísmo militante, en Bielorrusia la fe no desapareció. Andrei Yukhnik es un joven sacerdote bielorruso de 28 años. Nació en Lida, en la parte occidental de Bielorrusia, el 13…",
+      "titulo": "¿Qué lugar ocupa la Virgen en el corazón del Papa León XIV?",
+      "resumen": "Es la “causa de nuestra alegría”, madre y modelo de santidad. A Ella le encomendó su pontificado. En medio del cáncer, el mundo le suplicó por su salud y él le confió su vida. Aleteia analiza el lugar de la Virgen María…",
       "fuente": "Aleteia",
-      "url": "https://es.aleteia.org/2026/12/31/sacerdote-bielorruso-en-romaconsidero-mi-vocacion-un-don-recibido-para-ser-devuelto/",
+      "url": "https://es.aleteia.org/2026/12/31/que-lugar-ocupa-la-virgen-en-el-corazon-del-papa-leon-xiv/",
       "fecha": "2026-12-31",
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "‘Leave the church open’: In new handbook, Polish bishops prepare parishes for war",
-      "resumen": "In a new parish crisis guide, priests are told how to respond if an emergency interrupts Mass, while church basements may be used as temporary shelters for civilians.",
+      "titulo": "Pope Benedict XVI’s 1934 Christmas letter to go on display in 2027",
+      "resumen": "Remembering the passing of the Bavarian pope this week on New Year’s Eve, a new exhibit will feature the young Ratzinger’s writings just in time for his 100th birthday in 2027.",
       "fuente": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/europe/leave-the-church-open-in-new-handbook-polish-bishops-prepare-parishes-for-war",
-      "fecha": "2026-12-30",
+      "url": "https://www.ewtnnews.com/world/europe/pope-benedict-xvi-s-1934-christmas-letter-to-go-on-display-in-2027",
+      "fecha": "2026-12-31",
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court",
-      "resumen": "New York City Mayor Zohran Kwame Mamdani and Gov. Kathy Hochul unveiled a $1.9 million push funding habeas corpus petitions against ICE detentions.",
-      "fuente": "Fox News",
-      "url": "https://www.foxnews.com/politics/hochul-mamdani-announce-1-9m-push-challenge-ice-detentions-federal-court",
-      "fecha": "2026-12-30",
+      "titulo": "Newsom taps brakes, Khanna revs up as 2028 Dem White House free-for-all kicks off",
+      "resumen": "The likely and possible contenders for the Democratic nomination include two veterans of former President Joe Biden's administration.",
+      "fuente": "NY Post",
+      "url": "https://nypost.com/2026/12/31/us-news/gavin-newsom-taps-brakes-ro-khanna-revs-up-as-2028-dem-white-house-runs-set-to-begin/",
+      "fecha": "2026-12-31",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "James Carville calls for Dems to impeach Trump: ‘He’ll destroy the country’",
-      "resumen": "Democratic strategist James Carville urges Democrats to impeach Donald Trump immediately upon taking office, warning he will destroy the country.",
-      "fuente": "NY Post",
-      "url": "https://nypost.com/2026/12/30/us-news/james-carville-calls-for-dems-to-impeach-trump-hell-destroy-the-country/",
-      "fecha": "2026-12-30",
+      "titulo": "Trump bans money transfers to Somalia in latest crackdown",
+      "resumen": "President Trump on Wednesday signed an executive order banning money transfers from the U.S. to Somalia, citing national security concerns despite warnings that the move could threaten a financial lifeline for families…",
+      "fuente": "The Hill",
+      "url": "https://thehill.com/policy/international/6309840-trump-signs-somalia-remittance-ban/",
+      "fecha": "2026-12-31",
       "cat": "🇺🇸 Política de EE. UU."
+    },
+    {
+      "titulo": "Afirman que Milei subió en las encuestas tras la entrevista con Rosemblat",
+      "resumen": "Lucas Morando reveló en TN que una consultora que trabaja para la oposición registró una mejora de cuatro puntos en la imagen positiva del Presidente. Leer más",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/politica/afirman-que-milei-subio-en-las-encuestas-tras-la-entrevista-con-rosemblat-a63J52h1rwrJ",
+      "fecha": "2026-12-31",
+      "cat": "🇦🇷 Política argentina"
     },
     {
       "titulo": "Javier Milei y sus medidas, EN VIVO: “Apoyo fervientemente las decisiones de Trump respecto a Cuba”, dijo el Presidente",
@@ -132,27 +140,19 @@
       "cat": "🇦🇷 Política argentina"
     },
     {
-      "titulo": "Carlos Bianco, ministro de Gobierno de la provincia de Buenos Aires, remarcó: “No estamos de acuerdo con nada de lo que ha hecho Milei”",
-      "resumen": "El funcionario denunció: \"Nosotros padecemos en la provincia las consecuencias de la motosierra, del ajuste\". También remarcó que la expresidenta Cristina Kirchner “está injustamente condenada\", y adelantó que seguirán…",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/politica/carlos-bianco-ministro-de-gobierno-de-la-provincia-de-buenos-aires-remarco-no-estamos-de-acuerdo-con-nada-de-lo-que-ha-hecho-milei-ah0Na5j1B3iX",
-      "fecha": "2026-12-31",
-      "cat": "🇦🇷 Política argentina"
-    },
-    {
-      "titulo": "Gobierno busca ampliar plazo de detención para extranjeros con antecedentes: esto es todo lo que se sabe",
-      "resumen": "Dentro del marco de la delegación de facultades, el gobierno busca ampliar a ocho días el plazo de detención temporal de extranjeros en situación irregular en el país. La medida, según refirieron fuentes cercanas al…",
-      "fuente": "El Comercio",
-      "url": "https://elcomercio.pe/politica/gobierno-busca-ampliar-a-ocho-dias-plazo-de-detencion-para-extranjeros-con-antecedentes-noticia/",
+      "titulo": "Yahaira Plasencia respondió a seguidor que le exigió independizarse de sus padres y explica por qué sigue con ellos",
+      "resumen": "La salsera sostuvo que su padre y su madre conservan sus actividades por elección, mientras ella prioriza acompañarlos y retribuir los sacrificios que hicieron por su familia",
+      "fuente": "Infobae Perú",
+      "url": "https://www.infobae.com/peru/2026/12/31/yahaira-plasencia-respondio-a-seguidor-que-le-exigio-independizarse-de-sus-padres-y-explica-por-que-sigue-con-ellos/",
       "fecha": "2026-12-31",
       "cat": "🇵🇪 Política peruana"
     },
     {
-      "titulo": "Carlos Loyola, nuevo jefe de la ONPE, evaluará continuidad de funcionarios en la institución: “No se va a repetir un 12 de abril”",
-      "resumen": "El nuevo jefe de la ONPE señaló que los problemas presentados en la primera vuelta de las pasadas elecciones generales no deben repetirse. Del mismo modo, descartó que haya ocurrido algún intento de fraude en el…",
-      "fuente": "La República",
-      "url": "https://larepublica.pe/politica/2026/12/30/carlos-loyola-nuevo-jefe-de-la-onpe-evaluara-continuidad-de-funcionarios-de-la-onpe-no-se-va-a-repetir-un-12-de-abril-hnews-1879050",
-      "fecha": "2026-12-30",
+      "titulo": "Nuevo jefe de ONPE busca implementar el “preconteo”: ¿Es viable esta propuesta que permitiría tener resultados el mismo día de las elecciones?",
+      "resumen": "Un día después de jurar como nuevo jefe de la Oficina Nacional de Procesos Electorales (ONPE), Carlos Loyola Escadillo, marcó distancia de la administración de Piero Corvetto al referir que no se repetirá un 12 de abril…",
+      "fuente": "El Comercio",
+      "url": "https://elcomercio.pe/politica/nuevo-jefe-de-onpe-busca-implementar-el-preconteo-es-viable-esta-propuesta-que-permitiria-tener-resultados-el-mismo-dia-de-las-elecciones-noticia/",
+      "fecha": "2026-12-31",
       "cat": "🇵🇪 Política peruana"
     }
   ]
