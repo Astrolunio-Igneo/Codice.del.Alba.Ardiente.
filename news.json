@@ -1,12 +1,26 @@
 {
-  "actualizado": "2027-01-01T01:20:56+00:00",
+  "actualizado": "2027-01-01T12:40:35+00:00",
   "items": [
     {
-      "titulo": "The Case for Selling American AI Chips to China",
-      "resumen": "America’s technological dominance is better served by keeping China dependent on American technology than by incentivizing it to build an independent semiconductor industry.",
+      "titulo": "Review: The Government's War on Exotic Reptiles",
+      "resumen": "The director of Tiger King and Chimp Crazy turns to the reptile trade.",
       "fuente": "Reason",
-      "url": "https://reason.com/2026/12/31/the-case-for-selling-american-ai-chips-to-china/",
-      "fecha": "2026-12-31"
+      "url": "https://reason.com/2027/01/01/monsters-of-god/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "titulo": "After Bombing Cuba, Trump Turns to Red Scare Law At Home",
+      "resumen": "President Donald Trump has directed the Justice Department to pursue individuals and organizations “involved with the Communist Cuban regime” under a McCarthy-era law. What constitutes such involvement, the president…",
+      "fuente": "Libertarian Institute",
+      "url": "https://libertarianinstitute.org/news/after-bombing-cuba-trump-turns-to-red-scare-law-at-home/?utm_source=rss&utm_medium=rss&utm_campaign=after-bombing-cuba-trump-turns-to-red-scare-law-at-home",
+      "fecha": "2027-01-01"
+    },
+    {
+      "titulo": "Why There Is Still No Peace On Earth",
+      "resumen": "All of America’s unneeded military muscle – along with globe-spanning bases, alliances and hegemonic pretensions – have everywhere and always been justified by the claim that the assorted foreign devils Washington has…",
+      "fuente": "Antiwar.com",
+      "url": "https://original.antiwar.com/david_stockman/2026/12/31/why-there-is-still-no-peace-on-earth/?utm_source=rss&utm_medium=rss&utm_campaign=why-there-is-still-no-peace-on-earth",
+      "fecha": "2027-01-01"
     },
     {
       "titulo": "America First vs. Israel First at Turning Point USA’s AmericaFest",
@@ -14,20 +28,6 @@
       "fuente": "Ron Paul Institute",
       "url": "https://ronpaulinstitute.org/america-first-vs-israel-first-at-turning-point-usas-americafest/",
       "fecha": "2026-12-31"
-    },
-    {
-      "titulo": "What Are Israelis Actually Fighting About?",
-      "resumen": "It is becoming increasingly difficult to look at what is happening in the streets of Israel without recognizing the echoes of history. We are witnessing a mass mobilization of a violent, supremacist…",
-      "fuente": "Antiwar.com",
-      "url": "https://original.antiwar.com/daniel_zy_klein/2026/12/30/what-are-israelis-actually-fighting-about/?utm_source=rss&utm_medium=rss&utm_campaign=what-are-israelis-actually-fighting-about",
-      "fecha": "2026-12-31"
-    },
-    {
-      "titulo": "Iran Producing Hundreds of Drones Per Month",
-      "resumen": "A Washington Post investigation revealed that US intelligence assessments of Iran’s military capabilities contradicted the Trump administration’s claims about the success of the war. The Post reports that it “reviewed…",
-      "fuente": "Libertarian Institute",
-      "url": "https://libertarianinstitute.org/news/iran-producing-hundreds-of-drones-per-month/?utm_source=rss&utm_medium=rss&utm_campaign=iran-producing-hundreds-of-drones-per-month",
-      "fecha": "2026-12-30"
     },
     {
       "titulo": "What to Make of President Trump’s Trade War Against All?",
@@ -39,10 +39,24 @@
   ],
   "politica": [
     {
-      "titulo": "Trump orders DOJ to target Cuba-tied groups using Communist Control Act",
-      "resumen": "President Donald Trump invoked the Communist Control Act on Thursday, ordering Attorney General Todd Blanche to investigate “persons and organizations involved with the Communist Cuban regime” and enforce the act…",
+      "titulo": "California Democrat crime reforms keep helping convicted rapists",
+      "resumen": "In the latest installment of “What crazy California policy favors criminals?”, you can see that California Democrats, so concerned with “rape culture,” have made it a priority to ensure that rich rapists get out of…",
       "fuente": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/news/white-house/4849478/trump-doj-cuba-tied-groups-communist-control-act/",
+      "url": "https://www.washingtonexaminer.com/premium/4847004/california-democrat-crime-reforms-keep-helping-convicted-rapists/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "titulo": "Our Copyright Laws Are Too Complex. Just Ask Dick Tracy.",
+      "resumen": "Cartoon detective Dick Tracy should enter the public domain today, yet he simultaneously remains copyrighted and has been in the public domain for decades.",
+      "fuente": "Reason",
+      "url": "https://reason.com/2027/01/01/our-copyright-laws-are-too-complex-just-ask-dick-tracy/",
+      "fecha": "2027-01-01"
+    },
+    {
+      "titulo": "California Promotes a Failing School District",
+      "resumen": "Governor-elect Xavier Becerra’s pick for education commissioner comes from a school system that may soon be unable to make payroll.",
+      "fuente": "National Review",
+      "url": "https://www.nationalreview.com/article/california-promotes-a-failing-school-district",
       "fecha": "2027-01-01"
     },
     {
@@ -51,20 +65,6 @@
       "fuente": "The Daily Signal",
       "url": "https://www.dailysignal.com/2026/12/31/washington-new-years-resolutions/",
       "fecha": "2027-01-01"
-    },
-    {
-      "titulo": "The 5th Circuit Mulls a Texas Law That Vaguely Aims To Protect Minors From 'Harmful Material' on Social Media",
-      "resumen": "Two trade groups argue that the state's inscrutable filtering requirements violate the First Amendment and federal law.",
-      "fuente": "Reason",
-      "url": "https://reason.com/2026/12/31/the-5th-circuit-mulls-a-texas-law-that-vaguely-aims-to-protect-minors-from-harmful-material-on-social-media/",
-      "fecha": "2026-12-31"
-    },
-    {
-      "titulo": "How Trump’s Interventions Are Worse Than Iraq",
-      "resumen": "Trump and his aides have yet to assemble a plausible case of imminent danger.",
-      "fuente": "National Review",
-      "url": "https://www.nationalreview.com/article/how-trump-s-interventions-are-worse-than-iraq",
-      "fecha": "2026-12-31"
     },
     {
       "titulo": "The Populist Pincer",
@@ -76,82 +76,82 @@
   ],
   "diarias": [
     {
-      "titulo": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-      "resumen": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+      "titulo": "Ethiopia’s elusive quest for regional hegemony",
+      "resumen": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
       "fuente": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+      "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
       "fecha": "2027-01-01",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "resumen": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "titulo": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "resumen": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "fuente": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-31",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "fecha": "2027-01-01",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "Panic in France: ‘Allah Akbar’ shouts force evacuation of Strasbourg Cathedral",
-      "resumen": "Police arrested two men as officials ruled out terrorism and cited psychiatric hospitalizations, rattling a city scarred by a 2018 jihadist attack amid rising French church attacks.",
+      "titulo": "Pope Leo XIV deplores attacks on Christians in Mozambique",
+      "resumen": "The pontiff appealed to authorities to protect religious freedom following deadly attacks on Christian communities in northern Mozambique.",
       "fuente": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/europe/panic-in-france-allah-akbar-shouts-force-evacuation-of-strasbourg-cathedral",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-deplores-attacks-on-christians-in-mozambique",
       "fecha": "2027-01-01",
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "Vísperas y Te Deum: León XIV invita a «convertir nuestra forma de pensar y juzgar»",
-      "resumen": "Al caer la noche sobre Roma, el Papa presidió, como es tradición, las primeras vísperas de la Solemnidad de María Madre de Dios y el Te Deum. Bajo la bóveda de la Basílica de San Pedro y en presencia de 22 cardenales…",
-      "fuente": "Aleteia",
-      "url": "https://es.aleteia.org/2026/12/31/visperas-y-te-deum-leon-xiv-invita-a-convertir-nuestra-forma-de-pensar-y-juzgar/",
-      "fecha": "2026-12-31",
+      "titulo": "53 dialogue processes seek to restore peace around the world",
+      "resumen": "A research centre in Catalonia, Spain, studies the causes of armed conflicts that shake communities in so many countries, with the aim of strengthening efforts not only to bring hostilities to an end but also to prevent…",
+      "fuente": "Vatican News (EN)",
+      "url": "https://www.vaticannews.va/en/world/news/2027-01/53-dialogue-processes-seek-to-restore-peace-around-world.html",
+      "fecha": "2027-01-01",
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "Cuban drones could reach Mar-a-Lago, Trump says",
-      "resumen": "{beacon} {beacon} Defense &National Security Defense &National Security The Big Story Trump says Israeli intelligence warned Cuban drones could reach Mar-a-Lago President Trump said Thursday he was briefed on Israeli…",
+      "titulo": "Why your New Year’s resolutions won’t stick, and how to fix them",
+      "resumen": "When you review the year, report three numbers: the mean, the median, and the worst month.",
       "fuente": "The Hill",
-      "url": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/",
+      "url": "https://thehill.com/opinion/healthcare/6296165-accuracy-beats-moral-failure/",
       "fecha": "2027-01-01",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
-      "resumen": "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954.",
+      "titulo": "Ohio clears way for Ten Commandments in classrooms as Charlie Kirk’s legacy enters a new chapter",
+      "resumen": "Ohio Gov. Mike DeWine signed a bill creating Charlie Kirk Memorial Day and letting schools display the Ten Commandments in certain classrooms by 2027.",
       "fuente": "Fox News",
-      "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
-      "fecha": "2026-12-31",
+      "url": "https://www.foxnews.com/politics/ohio-clears-way-ten-commandments-classrooms-charlie-kirk-legacy-enters-new-chapter",
+      "fecha": "2027-01-01",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "En su mensaje de fin de año, Milei prometió menos inflación y recuperación de salarios y jubilaciones: “Lo más difícil ya lo hicimos juntos”",
-      "resumen": "El presidente sostuvo que la estabilización no llegó con igual intensidad a todos los hogares y atribuyó los avances al esfuerzo de trabajadores, comerciantes, empresarios y familias durante el período de ajuste",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2027/01/01/en-su-saludo-de-fin-de-ano-milei-prometio-menos-inflacion-y-recuperacion-de-salarios-y-jubilaciones-lo-mas-dificil-ya-lo-hicimos-juntos/",
-      "fecha": "2027-01-01",
-      "cat": "🇦🇷 Política argentina"
-    },
-    {
-      "titulo": "Javier Milei pasa el fin de año en la quinta de Olivos y pone en pausa la agenda oficial hasta el lunes",
-      "resumen": "Sin invitados a la cena, el Presidente permanecerá en la residencia durante los próximos días; regresó el miércoles a la noche de Estados Unidos y este jueves a la mañana habló con el nuevo primer ministro de Israel",
+      "titulo": "Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”, dijo el Presidente",
+      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/milei-pasa-el-fin-de-ano-en-la-quinta-de-olivos-y-pone-en-pausa-la-agenda-oficial-hasta-el-lunes-nid31122026/",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/",
       "fecha": "2027-01-01",
       "cat": "🇦🇷 Política argentina"
     },
     {
-      "titulo": "Revés fiscal para suspendido diputado Julián Pérez Mallqui: ¿Qué nuevas diligencias deberán realizarse tras anularse archivo de su caso?",
-      "resumen": "De acuerdo a la Primera Fiscalía Suprema en lo Penal el archivo del caso contra Julián Pérez Mallqui, por agredir a su empareja, se realizó sin el fundamento adecuado, analizando de manera fragmentada los elementos de…",
+      "titulo": "Una encuesta midió las tendencias de primera vuelta y balotaje y qué le piden los argentinos al próximo presidente",
+      "resumen": "Una encuesta midió las preferencias por el espacio político, un eventual balotaje entre Javier Milei y Axel Kicillof y las principales demandas de la sociedad para quien asuma el Gobierno en diciembre de 2027. Leer más",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/politica/una-encuesta-midio-las-tendencias-de-primera-vuelta-y-balotaje-y-que-le-piden-los-argentinos-al-proximo-presidente-aodyb4K1GNWV",
+      "fecha": "2027-01-01",
+      "cat": "🇦🇷 Política argentina"
+    },
+    {
+      "titulo": "Escenario político 2027: Estos son los casi 40 partidos perderían la inscripción y los 20 que mantienen vigencia",
+      "resumen": "Especialista José Tello advierte que podemos volver a escenas del pasado de ver a agrupaciones ofrecer productos a cambio de firmas, o que se podrán ver casos de compras de membretes legales vigentes.",
       "fuente": "El Comercio",
-      "url": "https://elcomercio.pe/politica/reves-fiscal-para-suspendido-diputado-julian-perez-mallqui-que-nuevas-diligencias-deberan-realizarse-tras-anularse-archivo-de-su-caso-noticia/",
+      "url": "https://elcomercio.pe/politica/partidos/escenario-politico-2027-estos-son-los-casi-40-partidos-perderian-la-inscripcion-y-los-20-que-mantienen-vigencia-noticia/",
       "fecha": "2027-01-01",
       "cat": "🇵🇪 Política peruana"
     },
     {
-      "titulo": "Cerca de 150 camiones siguen atrapados en la Panamericana Sur: tramo afectado tardaría al menos diez días más en reabrir",
-      "resumen": "El ministro de Vivienda, Mauricio Arnillas, advirtió sobre las dificultades para abastecer de gas a las regiones del sur del país y detalló las rutas alternativas que el Gobierno busca habilitar",
-      "fuente": "Infobae Perú",
-      "url": "https://www.infobae.com/peru/2027/01/01/cerca-de-150-camiones-siguen-atrapados-en-la-panamericana-sur-tramo-afectado-tardaria-al-menos-diez-dias-mas-en-reabrir/",
+      "titulo": "Poder Judicial rechaza terruqueo del presidente del TC a los jueces: “Es una grave e injustificada imputación”",
+      "resumen": "En un pronunciamiento del 30 de diciembre, la Corte calificó las afirmaciones como una imputación grave e injustificada, al señalar que no se citaron casos, resoluciones ni conductas concretas. El Poder Judicial…",
+      "fuente": "La República",
+      "url": "https://larepublica.pe/politica/2026/12/31/poder-judicial-rechaza-terruqueo-del-presidente-del-tc-a-los-jueces-es-una-grave-e-injustificada-imputacion-hnews-1334147",
       "fecha": "2027-01-01",
       "cat": "🇵🇪 Política peruana"
     }
