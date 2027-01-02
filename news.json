@@ -1,18 +1,18 @@
 {
-  "actualizado": "2027-01-01T22:12:07+00:00",
+  "actualizado": "2027-01-02T05:56:15+00:00",
   "items": [
+    {
+      "titulo": "Trump's New 35% Tariffs on Canadian Auto Imports",
+      "resumen": "The tariffs are harmful and ridiculous, and may be more vulnerable to legal challenge than previous Section 232 impositions. They also further strengthen the case for repealing Section 232.",
+      "fuente": "Reason",
+      "url": "https://reason.com/volokh/2027/01/01/trumps-new-35-tariffs-on-canadian-auto-imports/",
+      "fecha": "2027-01-01"
+    },
     {
       "titulo": "Trump’s Effort to Prevent ‘Communist’ Democrats from Taking Office",
       "resumen": "Steven Miller plans to make 2027 a nightmare for those of us opposed to Trump’s foreign policy agenda. The White House Chief of Staff said on December 30 the Trump administration will combat “anti-American political…",
       "fuente": "Ron Paul Institute",
       "url": "https://ronpaulinstitute.org/trumps-effort-to-prevent-communist-democrats-from-taking-office/",
-      "fecha": "2027-01-01"
-    },
-    {
-      "titulo": "Review: The Government's War on Exotic Reptiles",
-      "resumen": "The director of Tiger King and Chimp Crazy turns to the reptile trade.",
-      "fuente": "Reason",
-      "url": "https://reason.com/2027/01/01/monsters-of-god/",
       "fecha": "2027-01-01"
     },
     {
@@ -39,31 +39,31 @@
   ],
   "politica": [
     {
-      "titulo": "Beijing teases retaliatory measures after Trump bans Chinese cars in US",
-      "resumen": "The White House on Friday attracted censure from China for barring cars made in the country from the United States, as Beijing threatened retaliatory measures “in due course.” Earlier this week, President Donald Trump…",
+      "titulo": "In Iran and Cuba, a President Unbound",
+      "resumen": "Those who thought Trump would curtail his ambitions after the midterms fundamentally misunderstand the presidency — and this president.",
+      "fuente": "National Review",
+      "url": "https://www.nationalreview.com/article/in-iran-and-cuba-a-president-unbound",
+      "fecha": "2027-01-02"
+    },
+    {
+      "titulo": "Vance calls US troops best in the world in first comments since new strikes",
+      "resumen": "Vice President JD Vance hailed U.S. troops as the “best in the world” in his first comments since the United States and Israel renewed the intensive war against Iran. President Donald Trump was the first to announce the…",
       "fuente": "Washington Examiner",
-      "url": "https://www.washingtonexaminer.com/news/business/4849852/beijing-teases-retaliatory-measures-after-trump-bans-chinese-cars-in-us/",
-      "fecha": "2027-01-01"
+      "url": "https://www.washingtonexaminer.com/news/white-house/4850005/vance-calls-us-troops-best-in-the-world-in-first-comments-since-new-strikes/",
+      "fecha": "2027-01-02"
+    },
+    {
+      "titulo": "Trump Reveals Alleged Iranian Plot to Unleash Chemical Weapons on Americans as US, Israel Launch New Strikes",
+      "resumen": "Summary The U.S. and Israel launched renewed strikes on Iran Friday, as President Donald Trump accused the Islamic Republic of plotting an escalating series of attacks, including chemical weapons attacks on Western…",
+      "fuente": "The Daily Signal",
+      "url": "https://www.dailysignal.com/2027/01/01/trump-reveals-alleged-iranian-plot-to-unleash-chemical-weapons-on-americans-as-us-israel-launch-new-strikes/",
+      "fecha": "2027-01-02"
     },
     {
       "titulo": "Short Circuit: An inexhaustive weekly compendium of rulings from the federal courts of appeal",
       "resumen": "Shotgun pleadings, prudential ripeness, and brotherly unity.",
       "fuente": "Reason",
       "url": "https://reason.com/volokh/2027/01/01/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-91/",
-      "fecha": "2027-01-01"
-    },
-    {
-      "titulo": "House Democrats to Continue GOP-Initiated Probe Into Biden-Era Fentanyl Walking",
-      "resumen": "Summary In 2027, House Democrats will continue an investigation into a Biden-era fentanyl walking controversy that hit New Mexico. Outgoing House Oversight Committee Chairman James Comer, R-Ky., launched a probe into an…",
-      "fuente": "The Daily Signal",
-      "url": "https://www.dailysignal.com/2027/01/01/house-democrats-to-continue-gop-initiated-probe-into-biden-era-fentanyl-walking/",
-      "fecha": "2027-01-01"
-    },
-    {
-      "titulo": "California Promotes a Failing School District",
-      "resumen": "Governor-elect Xavier Becerra’s pick for education commissioner comes from a school system that may soon be unable to make payroll.",
-      "fuente": "National Review",
-      "url": "https://www.nationalreview.com/article/california-promotes-a-failing-school-district",
       "fecha": "2027-01-01"
     },
     {
@@ -76,19 +76,19 @@
   ],
   "diarias": [
     {
-      "titulo": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "resumen": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-      "fuente": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "fecha": "2027-01-01",
+      "titulo": "India news: US-Israel strikes on Iran raise concerns for India",
+      "resumen": "A conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.",
+      "fuente": "DW",
+      "url": "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf",
+      "fecha": "2027-01-02",
       "cat": "⚔️ Guerra"
     },
     {
-      "titulo": "Cuba marks revolution anniversary amid questions over US strikes",
-      "resumen": "Cuban officials said a US-struck facility made drones for defense. A US intelligence assessment found Cuba received Chinese and Russian support for drone development but no evidence it was preparing to attack the US.",
-      "fuente": "DW",
-      "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
-      "fecha": "2027-01-01",
+      "titulo": "US and Israel attack Iran again: What we know so far",
+      "resumen": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+      "fuente": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+      "fecha": "2027-01-02",
       "cat": "⚔️ Guerra"
     },
     {
@@ -108,51 +108,51 @@
       "cat": "⛪ Iglesia católica"
     },
     {
-      "titulo": "Should adults get measles vaccine? Experts say yes for some amid outbreaks",
-      "resumen": "Public health experts are advising some adults to get vaccinated against measles as cases climb across the country. While filling vaccination gaps in younger populations remains the central focus of immunization…",
+      "titulo": "Trump says there’s a ‘50-50, maybe 70-30’ chance Khamenei is dead",
+      "resumen": "President Trump said there is a 50-50 to 70-30 chance Iran's Supreme Leader Mojtaba Khamenei was killed in recent U.S. military strikes.",
+      "fuente": "NY Post",
+      "url": "https://nypost.com/2027/01/01/world-news/trump-says-theres-a-50-50-maybe-70-30-chance-khamenei-is-dead/",
+      "fecha": "2027-01-01",
+      "cat": "🇺🇸 Política de EE. UU."
+    },
+    {
+      "titulo": "Read: White House declassifies intelligence documents on Iran",
+      "resumen": "A White House released four pages of previously classified Iran war intelligence documents Friday night after the Trump administration launched a new wave of attacks against the Islamic Republic. Trump said in his post…",
       "fuente": "The Hill",
-      "url": "https://thehill.com/policy/healthcare/6309783-us-measles-cases-rising-adults-vaccination/",
-      "fecha": "2027-01-01",
+      "url": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/",
+      "fecha": "2027-01-02",
       "cat": "🇺🇸 Política de EE. UU."
     },
     {
-      "titulo": "Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message",
-      "resumen": "President Donald Trump touted Nicolás Maduro's capture and U.S. control of 65 billion barrels of Venezuelan oil in a New Year's video on Truth Social.",
-      "fuente": "Fox News",
-      "url": "https://www.foxnews.com/politics/trump-boasts-us-won-war-venezuela-48-minutes-secured-65b-barrels-oil-new-years-message",
-      "fecha": "2027-01-01",
-      "cat": "🇺🇸 Política de EE. UU."
-    },
-    {
-      "titulo": "Javier Milei y sus medidas, EN VIVO: “Estamos recuperando la certeza de que tenemos futuro”, dijo el Presidente",
-      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-estamos-recuperando-la-certeza-de-que-tenemos-futuro-dijo-el-nid01012027/",
-      "fecha": "2027-01-01",
-      "cat": "🇦🇷 Política argentina"
-    },
-    {
-      "titulo": "Milei habló una hora en un streaming de Año Nuevo, elogió a Pedro Rosemblat y aseguró: “Vamos a ganar la elección sin tener que hacer plan platita”",
-      "resumen": "El mandatario participó en el programa de Sergio \"Tronco\" Figliuolo emitido durante la madrugada de este viernes 1 de enero de 2027 por LacaStream, donde también hablaron Santilli, Menem, Quirno, Pettovello, Monteoliva…",
+      "titulo": "El acuerdo con los EEUU y los tratados aprobados por el Senado corren riesgo de caerse por un vicio legislativo",
+      "resumen": "La decisión oficialista de dividir el proyecto enviado por el Ejecutivo en diez expedientes dejó expuestos los acuerdos ya aprobados a una eventual impugnación ante la Justicia, según anticipan fuentes de la oposición",
       "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2027/01/01/milei-hablo-una-hora-en-un-streaming-de-ano-nuevo-elogio-a-pedro-rosenblat-y-aseguro-vamos-a-ganar-la-eleccion-sin-tener-que-hacer-plan-platita/",
-      "fecha": "2027-01-01",
+      "url": "https://www.infobae.com/politica/2026/12/30/los-tratados-internacionales-aprobados-por-el-oficialismo-en-la-cuerda-floja-por-un-vicio-de-origen-en-el-procedimiento-legislativo/",
+      "fecha": "2027-01-02",
       "cat": "🇦🇷 Política argentina"
     },
     {
-      "titulo": "Jaime Bayly: “Los políticos peruanos, sean de izquierda o de derecha, siempre encuentran la manera de decepcionarte”",
-      "resumen": "En esta entrevista exclusiva, Jaime Bayly reflexiona sobre su trayectoria literaria, su relación con Vargas Llosa y la situación política en Perú, al tiempo que destaca el poder como un narcótico adictivo. \"Los…",
-      "fuente": "La República",
-      "url": "https://larepublica.pe/politica/2026/02/14/jaime-bayly-los-politicos-peruanos-sean-de-izquierda-o-de-derecha-siempre-encuentran-la-manera-de-decepcionarte-hnews-1110858",
-      "fecha": "2027-01-01",
+      "titulo": "Elecciones 2027: el calendario completo, el mapa de los gobernadores y cómo juega Milei en cada provincia",
+      "resumen": "De febrero a octubre, 22 provincias renuevan su gobernador; cuándo vota cada uno, quiénes compiten y qué está en juego antes de las presidenciales de octubre",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/elecciones-2027-el-calendario-completo-el-mapa-de-los-gobernadores-y-como-juega-milei-en-cada-nid02012027/",
+      "fecha": "2027-01-02",
+      "cat": "🇦🇷 Política argentina"
+    },
+    {
+      "titulo": "Martín Vizcarra: PJ ordena que fiscalía siga tramitando caso por presunto tráfico de influencias",
+      "resumen": "El Juzgado de Investigación Preparatoria señaló que el Parlamento debe autorizar la judicialización del proceso contra Martín Vizcarra, en investigación en su contra por presunto tráfico de influencias.",
+      "fuente": "El Comercio",
+      "url": "https://elcomercio.pe/politica/martin-vizcarra-pj-ordena-que-fiscalia-siga-tramitando-caso-por-presunto-trafico-de-influencias-noticia/",
+      "fecha": "2027-01-02",
       "cat": "🇵🇪 Política peruana"
     },
     {
-      "titulo": "Fenómeno El Niño: Gobierno declara emergencia en más de 1.200 distritos por el riesgo de lluvias",
-      "resumen": "El decreto tendrá vigencia por 60 días e involucra a 22 departamentos y al Callao, donde se deberán ejecutar medidas de prevención, respuesta y rehabilitación",
-      "fuente": "Infobae Perú",
-      "url": "https://www.infobae.com/peru/2027/01/01/fenomeno-el-nino-gobierno-declara-emergencia-en-mas-de-1200-distritos-por-el-riesgo-de-lluvias/",
-      "fecha": "2027-01-01",
+      "titulo": "Jeanette Alonzo juró como alcaldesa de Lima y Rafael López Aliaga como primer regidor",
+      "resumen": "La nueva autoridad municipal asumió el cargo tras la salida de Renzo Reggiardo y la decisión del JNE de impedir que Rafael López Aliaga asumiera al considerar que su candidatura representaba una reelección encubierta.",
+      "fuente": "La República",
+      "url": "https://larepublica.pe/politica/2027/01/01/jeanette-alonzo-juro-como-alcaldesa-de-lima-y-rafael-lopez-aliaga-como-primer-regidor-hnews-92554",
+      "fecha": "2027-01-02",
       "cat": "🇵🇪 Política peruana"
     }
   ]
